@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-03",
+  "directory": "examples/2026-12-03/openai-cookbook-model-selection-guide",
+  "learning_level": "L3 - LLM application basics",
+  "learning_goal": "Read a small implementation of one model interaction, prompt, structured response, or tool call.",
+  "repository": {
+    "full_name": "openai/openai-cookbook",
+    "url": "https://github.com/openai/openai-cookbook",
+    "default_branch": "main",
+    "description": "Examples and guides for using the OpenAI API",
+    "language": "Jupyter Notebook"
+  },
+  "example": {
+    "title": "Model Selection Guide",
+    "path": "examples/partners/model_selection_guide",
+    "url": "https://github.com/openai/openai-cookbook/tree/main/examples/partners/model_selection_guide",
+    "matched_concepts": [
+      "model"
+    ],
+    "matched_languages": [
+      "python"
+    ],
+    "source_files": [
+      "examples/partners/model_selection_guide/agent_utils.py",
+      "examples/partners/model_selection_guide/tools.py"
+    ],
+    "test_files": [],
+    "source_overview": "A configured model invocation maps input to generated output, then dispatches model-requested tools through local functions.",
+    "source_overview_url": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/model_selection_guide/agent_utils.py"
+  },
+  "implementation_note": "Original teaching code informed by the Phase 1 discovery report. No upstream source files or tests were copied."
+}
