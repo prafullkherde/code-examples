@@ -1,8 +1,9 @@
 # Code examples
 
 Small, well-documented, tested code examples built from daily code
-discoveries. Every date folder contains one focused implementation with a
-detailed learning README, runnable source, tests, and source metadata.
+discoveries. Each example has a focused implementation with a matching
+learning README, runnable source, tests, and source metadata. A date folder can
+contain multiple distinct examples.
 
 
 
