@@ -1,13 +1,21 @@
-# Learning aim
+# Campaign idea generation
 
-Understand how to structure a small Python module that implements a simple function, write unit tests for it, and run the example without any external dependencies.
+## Learning aim
+
+Build a deterministic campaign-idea generator that validates its two inputs
+before formatting them into one readable result. This lesson focuses on
+input validation and string templating, not on calling an AI service.
 
 ## Fundamentals
 
-* Functions: defining inputs, returning values, and handling error cases.
-* Type hints: documenting expected argument and return types.
-* `unittest`: the standard library testing framework.
-* Project layout: separating source code, tests, and documentation.
+* **Input normalization:** strip surrounding whitespace before validating
+  user-provided text.
+* **Guard clauses:** reject empty audience or goal values with a clear
+  `ValueError` before formatting.
+* **String templating:** combine validated values into a predictable campaign
+  idea.
+* **Unit tests:** verify normal output and each invalid-input case with
+  `unittest`.
 
 ## How the code works
 
@@ -16,7 +24,7 @@ Understand how to structure a small Python module that implements a simple funct
 1. Strips surrounding whitespace from both inputs.
 2. Validates that neither argument is empty after stripping; if an argument is empty it raises a `ValueError` with a clear message.
 3. Formats the idea as:
-   
+
    `"Campaign for <audience>: <goals>."`
 
 The implementation is deliberately tiny so that beginners can focus on the mechanics of a function, error handling, and testing.
