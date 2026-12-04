@@ -15,6 +15,7 @@ grouped by UTC date and minute, with a readable lesson-concept folder.
 - [2026-12-04 05:14 UTC — Campaign idea generation (L3 - LLM application basics)](examples/2026-12-04-05-14/campaign-idea-generation/README.md)
 - [2026-12-04 05:30 UTC — URL domain extraction (L3 - LLM application basics)](examples/2026-12-04-05-30/url-domain-extraction/README.md)
 - [2026-12-04 05:55 UTC — kNN vector search (L4 - Retrieval and agent patterns)](examples/2026-12-04-05-55/knn-vector-search/README.md)
+- [2026-12-04 06:50 UTC — Log Parser with Functions (L5 - Systems languages)](examples/2026-12-04-06-50/log-parser-with-functions/README.md)
 ## Folder structure
 
 ```text
