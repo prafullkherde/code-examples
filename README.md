@@ -21,3 +21,4 @@ examples/
         └── tests/
             └── test_example.py
 ```
+- [2026-12-04 — Log Parser (L5 - Systems languages)](examples/2026-12-04/learngo-log-parser/README.md)
