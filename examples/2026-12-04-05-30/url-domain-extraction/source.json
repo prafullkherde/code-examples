@@ -1,6 +1,7 @@
 {
   "date": "2026-12-04",
-  "directory": "examples/2026-12-04-05-14-15-450165-AM-UTC/firecrawl-openai-swarm-firecrawl-3351e56c0d",
+  "lesson_title": "URL domain extraction",
+  "directory": "examples/2026-12-04-05-30/url-domain-extraction",
   "learning_level": "L3 - LLM application basics",
   "learning_goal": "Read a small implementation of one model interaction, prompt, structured response, or tool call.",
   "repository": {
@@ -14,8 +15,8 @@
   "example": {
     "code_files": [
       {
-        "path": "examples/openai_swarm_firecrawl/main.py",
-        "url": "https://github.com/firecrawl/firecrawl/blob/main/examples/openai_swarm_firecrawl/main.py"
+        "path": "examples/openai_swarm_firecrawl_web_extractor/main.py",
+        "url": "https://github.com/firecrawl/firecrawl/blob/main/examples/openai_swarm_firecrawl_web_extractor/main.py"
       }
     ],
     "matched_concepts": [
@@ -24,15 +25,15 @@
     "matched_languages": [
       "python"
     ],
-    "path": "examples/openai_swarm_firecrawl",
-    "readme_path": "examples/openai_swarm_firecrawl/README.md",
-    "readme_url": "https://github.com/firecrawl/firecrawl/blob/main/examples/openai_swarm_firecrawl/README.md",
-    "source_overview": "Create a campaign idea based on target audience and goals using OpenAI.",
-    "source_overview_file": "examples/openai_swarm_firecrawl/main.py",
-    "source_overview_url": "https://github.com/firecrawl/firecrawl/blob/main/examples/openai_swarm_firecrawl/main.py",
+    "path": "examples/openai_swarm_firecrawl_web_extractor",
+    "readme_path": null,
+    "readme_url": null,
+    "source_overview": "Map a website's pages using Firecrawl.",
+    "source_overview_file": "examples/openai_swarm_firecrawl_web_extractor/main.py",
+    "source_overview_url": "https://github.com/firecrawl/firecrawl/blob/main/examples/openai_swarm_firecrawl_web_extractor/main.py",
     "test_files": [],
-    "title": "Openai Swarm Firecrawl",
-    "url": "https://github.com/firecrawl/firecrawl/tree/main/examples/openai_swarm_firecrawl"
+    "title": "Openai Swarm Firecrawl Web Extractor",
+    "url": "https://github.com/firecrawl/firecrawl/tree/main/examples/openai_swarm_firecrawl_web_extractor"
   },
   "generated_files": [
     "README.md",
@@ -40,6 +41,6 @@
     "tests/__init__.py",
     "tests/test_example.py"
   ],
-  "generated_at": "2026-12-04T05:14:15.450165+00:00",
+  "generated_at": "2026-12-04T05:30:06.681918+00:00",
   "implementation_note": "Original teaching code informed by the linked discovery; not copied upstream code."
 }

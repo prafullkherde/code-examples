@@ -1,7 +1,10 @@
-# Happiness Vector – Mini RAG Example
+# kNN vector search
 
 ## Learning aim
-Teach how a simple **k‑nearest‑neighbors (kNN) search** can be used to retrieve similar vectors from a small in‑memory store.  The example shows the core idea without any network calls or external dependencies.
+Retrieve the *k* closest vectors from a small in-memory store using
+brute-force k-nearest-neighbors (kNN) search and Euclidean distance. The
+example demonstrates vector similarity without network calls or external
+dependencies.
 
 ## Fundamentals
 - A *vector* is a list of numbers that represents a datapoint (here an 8‑dimensional "happiness" vector).  

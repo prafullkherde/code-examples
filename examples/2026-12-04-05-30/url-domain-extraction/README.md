@@ -1,12 +1,19 @@
+# URL domain extraction
+
 Learning aim
-=============
+============
 Teach beginners how to **extract the domain name from a URL** and return it in a structured Python dictionary. This demonstrates basic string manipulation, use of the standard library's `urllib.parse`, and simple error handling.
 
 Fundamentals
 ============
-* `urllib.parse.urlparse` – parses a URL into components.
-* Dictionary literals – how to build a structured response.
-* Raising and catching exceptions – handling invalid input.
+* `urllib.parse.urlparse` splits a URL into scheme, network location, path,
+  and other components.
+* The network location (`netloc`) contains the hostname and may include a
+  port; it is distinct from the URL path.
+* Validation rejects inputs without a network location rather than returning
+  an empty domain.
+* A dictionary provides a small structured result containing both the
+  original URL and extracted domain.
 
 How the code works
 ==================

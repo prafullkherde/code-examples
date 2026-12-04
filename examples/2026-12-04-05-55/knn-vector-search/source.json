@@ -1,6 +1,7 @@
 {
   "date": "2026-12-04",
-  "directory": "examples/2026-12-04-05-55-46-766046-AM-UTC/ruview-happiness-vector-caab7f35e2",
+  "lesson_title": "kNN vector search",
+  "directory": "examples/2026-12-04-05-55/knn-vector-search",
   "learning_level": "L4 - Retrieval and agent patterns",
   "learning_goal": "Choose one compact RAG, MCP, memory, or agent-tool example rather than studying a full agent platform.",
   "repository": {
