@@ -1,14 +1,16 @@
 # Code examples
 
 Small, well-documented, tested code examples built from daily code
-discoveries. Every date folder contains one focused implementation with a
-detailed learning README, runnable source, tests, and source metadata.
+discoveries. Each example has a focused implementation with a matching
+learning README, runnable source, tests, and source metadata. A date folder can
+contain multiple distinct examples.
 
 
 
 ## Daily examples
 
 - [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)
+- [2026-12-04 — Log Parser (L5 - Systems languages, Go)](examples/2026-12-04/learngo-log-parser/README.md)
 
 ## Folder structure
 
@@ -18,9 +20,6 @@ examples/
     └── <repository-and-concept>/
         ├── README.md
         ├── source.json
-        ├── src/
-        │   └── example.py
-        └── tests/
-            └── test_example.py
+        ├── implementation source
+        └── tests
 ```
-- [2026-12-04 — Log Parser (L5 - Systems languages)](examples/2026-12-04/learngo-log-parser/README.md)
