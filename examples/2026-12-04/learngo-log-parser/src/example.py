@@ -1,70 +1,56 @@
 import sys
-from collections import defaultdict
-from typing import Dict, Iterable, Tuple
+from typing import Dict, TextIO
 
 
-def parse_line(line: str, lineno: int) -> Tuple[str, int]:
-    """Parse a single line of the log.
+def parse_log(stream: TextIO) -> Dict[str, int]:
+    """Parse lines of the form ``<domain> <visits>``.
 
-    Expected format: `<domain> <visits>` where ``visits`` is a non‑negative integer.
-    Raises ``ValueError`` with a helpful message if the line is malformed.
+    Returns a dictionary mapping domain to total visits.
+    Raises ``ValueError`` with a descriptive message if a line is malformed.
     """
-    parts = line.split()
-    if len(parts) != 2:
-        raise ValueError(f"wrong input: [{line}] (line #{lineno})")
-    domain, visits_str = parts
-    try:
-        visits = int(visits_str)
-    except Exception:
-        raise ValueError(f"wrong input: \"{visits_str}\" (line #{lineno})")
-    if visits < 0:
-        raise ValueError(f"wrong input: \"{visits}\" (line #{lineno})")
-    return domain, visits
-
-
-def parse_log(stream: Iterable[str]) -> Dict[str, int]:
-    """Read *stream* line by line and aggregate visits per domain.
-
-    On the first malformed line a ``ValueError`` is raised.
-    """
-    visits_by_domain: Dict[str, int] = defaultdict(int)
-    for lineno, raw in enumerate(stream, start=1):
+    visits: Dict[str, int] = {}
+    for line_number, raw in enumerate(stream, start=1):
         line = raw.strip()
         if not line:
-            continue  # skip empty lines
-        domain, visits = parse_line(line, lineno)
-        visits_by_domain[domain] += visits
-    return visits_by_domain
+            # ignore empty lines
+            continue
+        parts = line.split()
+        if len(parts) != 2:
+            raise ValueError(f"wrong input: [{line}] (line #{line_number})")
+        domain, count_str = parts
+        if not count_str.lstrip("-").isdigit():
+            raise ValueError(f"wrong input: \"{count_str}\" (line #{line_number})")
+        count = int(count_str)
+        if count < 0:
+            raise ValueError(f"wrong input: \"{count_str}\" (line #{line_number})")
+        visits[domain] = visits.get(domain, 0) + count
+    return visits
 
 
-def format_report(data: Dict[str, int]) -> str:
-    """Return a formatted table for *data*.
+def format_report(visits: Dict[str, int]) -> str:
+    """Create a pretty‑printed report from the ``visits`` map.
 
-    Columns are aligned based on the longest domain name.
+    The output mimics the style shown in the original Go exercise.
     """
-    if not data:
-        return ""  # nothing to report
-    domain_width = max(len(domain) for domain in data.keys())
-    header = f"{'DOMAIN'.ljust(domain_width)}   VISITS"
-    separator = "-" * (domain_width + 7)
+    header = "DOMAIN".ljust(35) + "VISITS"
+    separator = "-" * 45
     lines = [header, separator]
     total = 0
-    for domain, visits in sorted(data.items()):
-        lines.append(f"{domain.ljust(domain_width)}   {visits}")
-        total += visits
-    lines.append(f"TOTAL{' ' * (domain_width - 5)}   {total}")
+    for domain in sorted(visits):
+        count = visits[domain]
+        total += count
+        lines.append(domain.ljust(35) + str(count))
+    lines.append("TOTAL".ljust(35) + str(total))
     return "\n".join(lines)
 
 
 def main() -> None:
     try:
-        aggregated = parse_log(sys.stdin)
+        visits = parse_log(sys.stdin)
     except ValueError as err:
         print(err)
         sys.exit(1)
-    report = format_report(aggregated)
-    if report:
-        print(report)
+    print(format_report(visits))
 
 
 if __name__ == "__main__":

@@ -1,67 +1,55 @@
 # Learning aim
 
-Learn how to parse structured text input, aggregate data using a dictionary, and handle malformed input gracefully. This lesson implements a simple **log parser** in Python, mirroring the Go exercise from the *learngo* repository.
-
----
+Teach beginners how to parse structured text input (a simple log file) using Python's standard library, reinforcing concepts of input scanning, error handling, and aggregating data.
 
 ## Fundamentals
 
-* **Reading from stdin** – the program processes a stream of lines supplied via standard input.
-* **String splitting** – each line is expected to contain a domain name and an integer visit count separated by whitespace.
-* **Dictionary aggregation** – we sum the visits per domain.
-* **Error handling** – if a line cannot be parsed (wrong number of fields, non‑numeric or negative count), the program reports the line number and aborts.
-* **Reporting** – after successful parsing we print a table with the domain, its total visits, and a final total line.
-
----
+- **Reading from stdin** – `sys.stdin` provides a file‑like object for piped input.
+- **Splitting strings** – `str.split()` separates a line into fields.
+- **Maps / dictionaries** – Collect counts per domain.
+- **Error handling** – Detect malformed lines and report the line number.
+- **Formatting output** – Align columns with `str.ljust` / f‑strings.
 
 ## How the code works
 
-1. `parse_log(stream)` reads the supplied text stream line‑by‑line.
-2. For each line it:
-   * Strips whitespace and skips empty lines.
-   * Splits the line into two parts. Anything else triggers a `ValueError` with a clear message.
-   * Converts the second part to an integer and checks that it is non‑negative.
-   * Updates a `defaultdict(int)` that stores the accumulated visits per domain.
-3. When the whole input is processed, `format_report(data)` builds the textual table:
-   * Columns are aligned to the longest domain name.
-   * A separator line separates the header from the data.
-   * A final `TOTAL` line sums all visits.
-4. The `main()` function wires everything together, printing the report or the error message.
-
----
+1. The script reads each line from standard input.
+2. Each line is expected to contain a domain and a positive integer visit count separated by whitespace.
+3. The line is split; if the split does not yield exactly two parts, or the count is not a non‑negative integer, the program prints an error message of the form `wrong input: <problem> (line #N)` and exits with a non‑zero status.
+4. Valid entries are aggregated in a dictionary `visits[domain]`.
+5. After processing all lines, the domains are printed in alphabetical order together with their total visits, followed by a line showing the grand total.
 
 ## Folder structure
 
 ```
-.
-├─ README.md          # this documentation
-├─ src
-│   └─ example.py     # log‑parser implementation
-└─ tests
-    ├─ __init__.py    # makes the folder a package
-    └─ test_example.py# unit tests for the parser
+lesson-
+│   README.md               # this file
+│
+└───src
+│   │   example.py          # the log‑parser implementation
+│
+└───tests
+    │   __init__.py         # makes the folder a package
+    │   test_example.py     # unit tests for the parser
 ```
-
----
 
 ## Requirements
 
-* Python 3.11 or newer
-* No external libraries – only the Python standard library is used.
-* No API keys, network access, or files other than those in this repository.
-
----
+- Python 3.11 or newer (standard library only).
+- No external services, API keys, or network access are required.
 
 ## Run the example
 
 ```bash
-# From the repository root
-python -m src.example < examples/log.txt
+# Save a sample log to a file (log.txt)
+cat > log.txt <<'EOF'
+blog.golang.org 30
+golang.org 10
+learngoprogramming.com 20
+EOF
+
+# Pipe it into the program
+python -m src.example < log.txt
 ```
-
-Replace `examples/log.txt` with any file containing lines of the form `domain visits`.
-
----
 
 ## Run the tests
 
@@ -69,51 +57,41 @@ Replace `examples/log.txt` with any file containing lines of the form `domain vi
 python -m unittest discover -s tests
 ```
 
-All tests should pass.
-
----
-
 ## Expected result
 
-For a valid input like:
+Running the example with the provided `log.txt` prints:
 
 ```
-blog.golang.org 30
-golang.org 10
-learngoprogramming.com 20
+DOMAIN                             VISITS
+---------------------------------------------
+blog.golang.org                        30
+golang.org                             10
+learngoprogramming.com                 20
+TOTAL                                  60
 ```
 
-the program prints:
+Running the tests should report all tests passing:
 
 ```
-DOMAIN                     VISITS
------------------------------------
-blog.golang.org                 30
-golang.org                      10
-learngoprogramming.com          20
-TOTAL                           60
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+OK
 ```
-
-If an invalid line is encountered, e.g. `golang.org` (missing count) on line 3, the output is:
-
-```
-wrong input: [golang.org] (line #3)
-```
-
----
 
 ## Try changing it
 
-* Modify the separator line style.
-* Add support for comments – lines starting with `#` are ignored.
-* Extend the parser to accept CSV input (comma‑separated values).
+- Modify the input format (e.g., use a comma separator) and adapt the parser.
+- Add support for duplicate domain entries and verify the aggregation.
+- Introduce a command‑line flag to output JSON instead of a table.
 
 ---
 
-## Upstream reference
+**Upstream repository**: https://github.com/inancgumus/learngo (Go examples)
 
-* Original Go exercise: https://github.com/inancgumus/learngo/tree/master/23-input-scanning/exercises/06-log-parser
-* This repository provides a **new teaching implementation** in Python, independent from the upstream code.
+**Selected upstream folder**: https://github.com/inancgumus/learngo/tree/master/23-input-scanning/exercises/06-log-parser
+
+The implementation here is a fresh Python version created for teaching purposes and does **not** copy the upstream Go source code.
 
 ## Phase 1 source references
 - Repository: [inancgumus/learngo](https://github.com/inancgumus/learngo)

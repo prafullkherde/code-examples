@@ -40,6 +40,6 @@
     "tests/__init__.py",
     "tests/test_example.py"
   ],
-  "generated_at": "2026-12-04T03:03:07.720492+00:00",
+  "generated_at": "2026-12-04T03:20:17.741838+00:00",
   "implementation_note": "Original teaching code informed by the linked discovery; not copied upstream code."
 }
