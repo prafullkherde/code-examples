@@ -17,6 +17,9 @@ grouped by UTC date and minute, with a readable lesson-concept folder.
 - [2026-12-04 05:55 UTC — kNN vector search (L4 - Retrieval and agent patterns)](examples/2026-12-04-05-55/knn-vector-search/README.md)
 - [2026-12-04 06:50 UTC — Log Parser with Functions (L5 - Systems languages)](examples/2026-12-04-06-50/log-parser-with-functions/README.md)
 - [2026-12-05 09:50 UTC — Method Overloading and Overriding (Roadmap - Java)](examples/2026-12-05-09-50/roadmap-java-method-overloading-and-overriding/README.md)
+## Roadmap lessons
+
+- [2026-12-05 10:18 UTC — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-10-18/java-threads-in-java/README.md)
 ## Folder structure
 
 ```text
@@ -27,4 +30,12 @@ examples/
         ├── source.json
         ├── implementation source
         └── tests
-```
+
+
+roadmap-lessons/
+└── YYYY-MM-DD-HH-MM/
+    └── <language>-<lesson-concept>/
+        ├── README.md
+        ├── source.json
+        ├── implementation source
+        └── tests```
