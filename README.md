@@ -20,6 +20,7 @@ grouped by UTC date and minute, with a readable lesson-concept folder.
 ## Roadmap lessons
 
 - [2026-12-05 10:18 UTC — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-10-18/java-threads-in-java/README.md)
+- [2026-12-05 10:21 UTC — Pipenv Basics (Roadmap - Python)](roadmap-lessons/2026-12-05-10-21/python-pipenv-basics/README.md)
 ## Folder structure
 
 ```text
