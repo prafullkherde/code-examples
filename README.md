@@ -22,6 +22,7 @@ grouped by UTC date and minute, with a readable lesson-concept folder.
 - [2026-12-05 10:18 UTC — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-10-18/java-threads-in-java/README.md)
 - [2026-12-05 10:21 UTC — Pipenv Basics (Roadmap - Python)](roadmap-lessons/2026-12-05-10-21/python-pipenv-basics/README.md)
 - [2026-12-05 10:33 UTC — Methods and Dunder Methods (Roadmap - Python)](roadmap-lessons/2026-12-05-10-33/python-methods-and-dunder-methods/README.md)
+- [2026-12-05 11:44 UTC — Plotly Dash – Introductory Lesson (Roadmap - Python)](roadmap-lessons/2026-12-05-11-44/python-plotly-dash-introductory-lesson/README.md)
 ## Folder structure
 
 ```text
