@@ -26,6 +26,7 @@ grouped by UTC date and minute, with a readable lesson-concept folder.
 - [2026-12-06 02:42 UTC — Hibernate‑like In‑Memory ORM Demo (Roadmap - Java)](roadmap-lessons/2026-12-06-02-42/java-hibernate-like-in-memory-orm-demo/README.md)
 - [2026-12-06 02:56 UTC — Networking Basics in Java (Conceptual Demo) (Roadmap - Java)](roadmap-lessons/2026-12-06-02-56/java-networking-basics-in-java-conceptual-demo/README.md)
 - [2026-12-06 03:30 UTC — Binary Search Tree Basics (Roadmap - Python)](roadmap-lessons/2026-12-06-03-30/python-binary-search-tree-basics/README.md)
+- [2026-12-06 05:15 UTC — Testing in Java (Roadmap - Java)](roadmap-lessons/2026-12-06-05-15/java-testing-in-java/README.md)
 ## Folder structure
 
 ```text
