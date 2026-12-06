@@ -10,10 +10,11 @@
     "roadmaps/python/content/plotly-dash@7zcpXN3krnS3tMRWVNIVe.md",
     "roadmaps/java/content/hibernate@UEiDzzodyEu5O1xFAFDly.md",
     "roadmaps/java/content/networking@JeMG0gU8IVRBZgczjXmPi.md",
-    "roadmaps/python/content/binary-search-tree@uJIqgsqUbE62Tyo3K75Qx.md"
+    "roadmaps/python/content/binary-search-tree@uJIqgsqUbE62Tyo3K75Qx.md",
+    "roadmaps/java/content/testing@LgpsnXV0CTvTspjnsd0Rd.md"
   ],
   "used_projects": [
     "https://github.com/langchain-ai/rag-from-scratch"
   ],
-  "last_successful_run": "2026-12-06T03:30:52.273023+00:00"
+  "last_successful_run": "2026-12-06T05:15:49.027326+00:00"
 }
