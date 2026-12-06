@@ -25,6 +25,7 @@ grouped by UTC date and minute, with a readable lesson-concept folder.
 - [2026-12-05 11:44 UTC — Plotly Dash – Introductory Lesson (Roadmap - Python)](roadmap-lessons/2026-12-05-11-44/python-plotly-dash-introductory-lesson/README.md)
 - [2026-12-06 02:42 UTC — Hibernate‑like In‑Memory ORM Demo (Roadmap - Java)](roadmap-lessons/2026-12-06-02-42/java-hibernate-like-in-memory-orm-demo/README.md)
 - [2026-12-06 02:56 UTC — Networking Basics in Java (Conceptual Demo) (Roadmap - Java)](roadmap-lessons/2026-12-06-02-56/java-networking-basics-in-java-conceptual-demo/README.md)
+- [2026-12-06 03:23 UTC — Spring Data JPA‑like Repository Pattern in Plain Java (Roadmap - Java)](roadmap-lessons/2026-12-06-03-23/java-spring-data-jpa-like-repository-pattern-in-plain-java/README.md)
 ## Folder structure
 
 ```text

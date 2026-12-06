@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "used_topics": [
+    "roadmaps/python/content/dictionaries@bc9CL_HMT-R6nXO1eR-gP.md",
+    "roadmaps/python/content/aiohttp@IBVAvFtN4mnIPbIuyUvEb.md",
+    "roadmaps/java/content/method-overloading--overriding@y-i56f1P_mMdvyBr7J4XE.md",
+    "roadmaps/java/content/threads@u_YysD7Bpnq-xkFX5yJGz.md",
+    "roadmaps/python/content/pipenv@IWq-tfkz-pSC1ztZl60vM.md",
+    "roadmaps/python/content/methods@zAS4YiEJ6VPsyABrkIG8i.md",
+    "roadmaps/python/content/plotly-dash@7zcpXN3krnS3tMRWVNIVe.md",
+    "roadmaps/java/content/hibernate@UEiDzzodyEu5O1xFAFDly.md",
+    "roadmaps/java/content/networking@JeMG0gU8IVRBZgczjXmPi.md",
+    "roadmaps/java/content/spring-data-jpa@WzWOxBUKKg6LeuBmVesc2.md"
+  ],
+  "used_projects": [],
+  "last_successful_run": "2026-12-06T03:23:48.893182+00:00"
+}
