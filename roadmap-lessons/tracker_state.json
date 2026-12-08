@@ -12,10 +12,11 @@
     "roadmaps/java/content/networking@JeMG0gU8IVRBZgczjXmPi.md",
     "roadmaps/python/content/binary-search-tree@uJIqgsqUbE62Tyo3K75Qx.md",
     "roadmaps/java/content/testing@LgpsnXV0CTvTspjnsd0Rd.md",
-    "roadmaps/python/content/learn-the-basics@GISOFMKvnBys0O0IMpz2J.md"
+    "roadmaps/python/content/learn-the-basics@GISOFMKvnBys0O0IMpz2J.md",
+    "roadmaps/python/content/conda@uh67D1u-Iv5cZamRgFEJg.md"
   ],
   "used_projects": [
     "https://github.com/langchain-ai/rag-from-scratch"
   ],
-  "last_successful_run": "2026-12-06T05:23:28.914278+00:00"
+  "last_successful_run": "2026-12-08T03:18:36.937704+00:00"
 }
