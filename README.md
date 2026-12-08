@@ -28,6 +28,7 @@ grouped by UTC date and minute, with a readable lesson-concept folder.
 - [2026-12-06 03:30 UTC — Binary Search Tree Basics (Roadmap - Python)](roadmap-lessons/2026-12-06-03-30/python-binary-search-tree-basics/README.md)
 - [2026-12-06 05:15 UTC — Testing in Java (Roadmap - Java)](roadmap-lessons/2026-12-06-05-15/java-testing-in-java/README.md)
 - [2026-12-06 05:23 UTC — Python Basics: Functions and Loops (Roadmap - Python)](roadmap-lessons/2026-12-06-05-23/python-python-basics-functions-and-loops/README.md)
+- [2026-12-08 03:18 UTC — Conda Basics for Beginners (Roadmap - Python)](roadmap-lessons/2026-12-08-03-18/python-conda-basics-for-beginners/README.md)
 ## Folder structure
 
 ```text
