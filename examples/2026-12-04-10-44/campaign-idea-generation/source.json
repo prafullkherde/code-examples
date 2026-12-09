@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "lesson_title": "Campaign idea generation",
+  "directory": "examples/2026-12-04-10-44/campaign-idea-generation",
+  "learning_level": "L3 - LLM application basics",
+  "learning_goal": "Read a small implementation of one model interaction, prompt, structured response, or tool call.",
+  "repository": {
+    "default_branch": "main",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "full_name": "firecrawl/firecrawl",
+    "language": "TypeScript",
+    "stargazers_count": 216346,
+    "url": "https://github.com/firecrawl/firecrawl"
+  },
+  "example": {
+    "code_files": [
+      {
+        "path": "examples/openai_swarm_firecrawl/main.py",
+        "url": "https://github.com/firecrawl/firecrawl/blob/main/examples/openai_swarm_firecrawl/main.py"
+      }
+    ],
+    "matched_concepts": [
+      "openai"
+    ],
+    "matched_languages": [
+      "python"
+    ],
+    "path": "examples/openai_swarm_firecrawl",
+    "readme_path": "examples/openai_swarm_firecrawl/README.md",
+    "readme_url": "https://github.com/firecrawl/firecrawl/blob/main/examples/openai_swarm_firecrawl/README.md",
+    "source_overview": "Create a campaign idea based on target audience and goals using OpenAI.",
+    "source_overview_file": "examples/openai_swarm_firecrawl/main.py",
+    "source_overview_url": "https://github.com/firecrawl/firecrawl/blob/main/examples/openai_swarm_firecrawl/main.py",
+    "test_files": [],
+    "title": "Openai Swarm Firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl/tree/main/examples/openai_swarm_firecrawl"
+  },
+  "generated_files": [
+    "README.md",
+    "src/example.py",
+    "tests/__init__.py",
+    "tests/test_example.py"
+  ],
+  "generated_at": "2026-12-04T05:14:15.450165+00:00",
+  "implementation_note": "Original teaching code informed by the linked discovery; not copied upstream code."
+}
