@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "lesson_title": "Log Parser with Functions",
+  "directory": "examples/2026-12-04-12-20/log-parser-with-functions",
+  "learning_level": "L5 - Systems languages",
+  "learning_goal": "Study a small runnable example in Rust, Go, or Zig, such as an HTTP handler, parser, concurrency primitive, or CLI.",
+  "repository": {
+    "default_branch": "master",
+    "description": "\u2764\ufe0f 1000+ Hand-Crafted Go Examples, Exercises, and Quizzes. \ud83d\ude80 Learn Go by fixing 1000+ tiny programs.",
+    "full_name": "inancgumus/learngo",
+    "language": "Go",
+    "stargazers_count": 20201,
+    "url": "https://github.com/inancgumus/learngo"
+  },
+  "example": {
+    "code_files": [
+      {
+        "path": "25-functions/exercises/rewrite-log-parser-using-funcs/main.go",
+        "url": "https://github.com/inancgumus/learngo/blob/master/25-functions/exercises/rewrite-log-parser-using-funcs/main.go"
+      }
+    ],
+    "matched_concepts": [
+      "parser"
+    ],
+    "matched_languages": [
+      "go"
+    ],
+    "path": "25-functions/exercises/rewrite-log-parser-using-funcs",
+    "readme_path": "25-functions/exercises/README.md",
+    "readme_url": "https://github.com/inancgumus/learngo/blob/master/25-functions/exercises/README.md",
+    "source_overview": "result stores the parsed result for a domain",
+    "source_overview_file": "25-functions/exercises/rewrite-log-parser-using-funcs/main.go",
+    "source_overview_url": "https://github.com/inancgumus/learngo/blob/master/25-functions/exercises/rewrite-log-parser-using-funcs/main.go",
+    "test_files": [],
+    "title": "Rewrite Log Parser Using Funcs",
+    "url": "https://github.com/inancgumus/learngo/tree/master/25-functions/exercises/rewrite-log-parser-using-funcs"
+  },
+  "generated_files": [
+    "README.md",
+    "src/example.py",
+    "tests/__init__.py",
+    "tests/test_example.py"
+  ],
+  "generated_at": "2026-12-04T06:50:08.712721+00:00",
+  "implementation_note": "Original teaching code informed by the linked discovery; not copied upstream code."
+}

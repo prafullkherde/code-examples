@@ -1,0 +1,21 @@
+{
+  "language": "Python",
+  "lesson_title": "Binary Search Tree Basics",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T03:30:52.273023+00:00",
+  "collection": "roadmap-lessons",
+  "directory": "roadmap-lessons/2026-12-06-09-00/python-binary-search-tree-basics",
+  "learning_level": "Roadmap - Python",
+  "topic": {
+    "id": "roadmaps/python/content/binary-search-tree@uJIqgsqUbE62Tyo3K75Qx.md",
+    "title": "Binary Search Tree",
+    "url": "https://raw.githubusercontent.com/nilbuild/developer-roadmap/master/roadmaps/python/content/binary-search-tree@uJIqgsqUbE62Tyo3K75Qx.md"
+  },
+  "topic_title": "Binary Search Trees",
+  "project": {
+    "language": "Python",
+    "title": "RAG for Document Search",
+    "url": "https://github.com/langchain-ai/rag-from-scratch",
+    "catalog": "build-your-own-x"
+  }
+}
