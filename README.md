@@ -36,6 +36,7 @@ lesson-concept folder.
 - [2026-12-08 09:26 — Documentation Basics (Roadmap - Java)](roadmap-lessons/2026-12-08-09-26/java-documentation-basics/README.md)
 - [2026-12-09 06:24 — Basic Syntax in Python (Roadmap - Python)](roadmap-lessons/2026-12-09-06-24/python-basic-syntax-in-python/README.md)
 - [2026-12-09 16:16 — Threading Basics (Roadmap - Python)](roadmap-lessons/2026-12-09-16-16/python-threading-basics/README.md)
+- [2026-12-09 20:40 — Basics of OOP (Roadmap - Java)](roadmap-lessons/2026-12-09-20-40/java-basics-of-oop/README.md)
 ## Folder structure
 
 ```text
