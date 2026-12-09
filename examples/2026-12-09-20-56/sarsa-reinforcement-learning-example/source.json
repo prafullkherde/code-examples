@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-09",
+  "lesson_title": "SARSA Reinforcement Learning Example",
+  "directory": "examples/2026-12-09-20-56/sarsa-reinforcement-learning-example",
+  "learning_level": "L1 - Foundational programming concepts",
+  "learning_goal": "Study one small implementation of a foundational concept, such as arrays, functions, loops, parsing, recursion, or variables.",
+  "repository": {
+    "default_branch": "main",
+    "description": "Build your own X - Master machine learning by building everything from scratch. It aims to cover everything from linear regression to deep learning to large language models (LLMs).",
+    "full_name": "amitshekhariitbhu/build-your-own-x-machine-learning",
+    "language": "Python",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "node_id": "MDc6TGljZW5zZTI=",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "stargazers_count": 826,
+    "url": "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning"
+  },
+  "example": {
+    "code_files": [
+      {
+        "path": "tutorials/miscellaneous-applications/sarsa-algorithm/sarsa_algorithm.py",
+        "url": "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning/blob/main/tutorials/miscellaneous-applications/sarsa-algorithm/sarsa_algorithm.py"
+      }
+    ],
+    "matched_concepts": [
+      "algorithm"
+    ],
+    "matched_languages": [
+      "python"
+    ],
+    "path": "tutorials/miscellaneous-applications/sarsa-algorithm",
+    "readme_path": null,
+    "readme_url": null,
+    "source_overview": "Roll out a policy(state)->action, return total reward and step count",
+    "source_overview_file": "tutorials/miscellaneous-applications/sarsa-algorithm/sarsa_algorithm.py",
+    "source_overview_url": "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning/blob/main/tutorials/miscellaneous-applications/sarsa-algorithm/sarsa_algorithm.py",
+    "test_files": [],
+    "title": "Sarsa Algorithm",
+    "url": "https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning/tree/main/tutorials/miscellaneous-applications/sarsa-algorithm"
+  },
+  "generated_files": [
+    "README.md",
+    "src/example.py",
+    "tests/__init__.py",
+    "tests/test_example.py"
+  ],
+  "generated_at": "2026-12-09T20:56:22.296942+05:30",
+  "implementation_note": "Original teaching code informed by the linked discovery; not copied upstream code."
+}
