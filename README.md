@@ -21,6 +21,7 @@ lesson-concept folder.
 - [2026-12-04 12:20 — Log Parser with Functions (L5 - Systems languages)](examples/2026-12-04-12-20/log-parser-with-functions/README.md)
 - [2026-12-05 15:20 — Method Overloading and Overriding (Roadmap - Java)](examples/2026-12-05-15-20/roadmap-java-method-overloading-and-overriding/README.md)
 - [2026-12-08 19:11 — Monte Carlo Tree Search for Tic‑Tac‑Toe (L1 - Foundational programming concepts)](examples/2026-12-08-19-11/monte-carlo-tree-search-for-tic-tac-toe/README.md)
+- [2026-12-09 20:56 — SARSA Reinforcement Learning Example (L1 - Foundational programming concepts)](examples/2026-12-09-20-56/sarsa-reinforcement-learning-example/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
