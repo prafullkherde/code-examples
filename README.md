@@ -31,6 +31,7 @@ grouped by UTC date and minute, with a readable lesson-concept folder.
 - [2026-12-06 05:23 UTC — Python Basics: Functions and Loops (Roadmap - Python)](roadmap-lessons/2026-12-06-05-23/python-python-basics-functions-and-loops/README.md)
 - [2026-12-08 03:18 UTC — Conda Basics for Beginners (Roadmap - Python)](roadmap-lessons/2026-12-08-03-18/python-conda-basics-for-beginners/README.md)
 - [2026-12-08 03:56 UTC — Documentation Basics (Roadmap - Java)](roadmap-lessons/2026-12-08-03-56/java-documentation-basics/README.md)
+- [2026-12-09 00:54 UTC — Basic Syntax in Python (Roadmap - Python)](roadmap-lessons/2026-12-09-00-54/python-basic-syntax-in-python/README.md)
 ## Folder structure
 
 ```text
