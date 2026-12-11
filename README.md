@@ -38,6 +38,7 @@ lesson-concept folder.
 - [2026-12-09 06:24 — Basic Syntax in Python (Roadmap - Python)](roadmap-lessons/2026-12-09-06-24/python-basic-syntax-in-python/README.md)
 - [2026-12-09 16:16 — Threading Basics (Roadmap - Python)](roadmap-lessons/2026-12-09-16-16/python-threading-basics/README.md)
 - [2026-12-09 20:40 — Basics of OOP (Roadmap - Java)](roadmap-lessons/2026-12-09-20-40/java-basics-of-oop/README.md)
+- [2026-12-11 12:45 — Introduction to Unit Testing with unittest (Roadmap - Python)](roadmap-lessons/2026-12-11-12-45/python-introduction-to-unit-testing-with-unittest/README.md)
 ## Folder structure
 
 ```text

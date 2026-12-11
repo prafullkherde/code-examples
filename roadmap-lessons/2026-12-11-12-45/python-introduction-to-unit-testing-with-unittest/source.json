@@ -1,0 +1,16 @@
+{
+  "language": "Python",
+  "lesson_title": "Introduction to Unit Testing with unittest",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T12:45:07.008513+05:30",
+  "collection": "roadmap-lessons",
+  "directory": "roadmap-lessons/2026-12-11-12-45/python-introduction-to-unit-testing-with-unittest",
+  "learning_level": "Roadmap - Python",
+  "topic": {
+    "id": "roadmaps/python/content/pytest@3FDwJpesfelEyJrNWtm0V.md",
+    "title": "Pytest",
+    "url": "https://raw.githubusercontent.com/nilbuild/developer-roadmap/master/roadmaps/python/content/pytest@3FDwJpesfelEyJrNWtm0V.md"
+  },
+  "topic_title": "pytest",
+  "project": null
+}
