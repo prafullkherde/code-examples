@@ -17,10 +17,11 @@
     "roadmaps/java/content/documentation@vRZAtylN3zfHIv3SidYkA.md",
     "roadmaps/python/content/basic-syntax@6xRncUs3_vxVbDur567QA.md",
     "roadmaps/python/content/threading@UIx0XYaOgXXlYbbQtjiPq.md",
-    "roadmaps/java/content/basics-of-oop@DZ4BX4NYeCQbjGSj56lng.md"
+    "roadmaps/java/content/basics-of-oop@DZ4BX4NYeCQbjGSj56lng.md",
+    "roadmaps/python/content/pytest@3FDwJpesfelEyJrNWtm0V.md"
   ],
   "used_projects": [
     "https://github.com/langchain-ai/rag-from-scratch"
   ],
-  "last_successful_run": "2026-12-09T20:40:11.787206+05:30"
+  "last_successful_run": "2026-12-11T12:45:07.008513+05:30"
 }
