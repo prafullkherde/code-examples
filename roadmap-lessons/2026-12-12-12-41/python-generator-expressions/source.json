@@ -1,0 +1,21 @@
+{
+  "language": "Python",
+  "lesson_title": "Generator Expressions",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:41:22.582064+05:30",
+  "collection": "roadmap-lessons",
+  "directory": "roadmap-lessons/2026-12-12-12-41/python-generator-expressions",
+  "learning_level": "Roadmap - Python",
+  "topic": {
+    "id": "roadmaps/python/content/generator-expressions@jnLIVRrWxcX3yq3Op91Vr.md",
+    "title": "Generator Expressions",
+    "url": "https://raw.githubusercontent.com/nilbuild/developer-roadmap/master/roadmaps/python/content/generator-expressions@jnLIVRrWxcX3yq3Op91Vr.md"
+  },
+  "topic_title": "Generator Expressions",
+  "project": {
+    "language": "Python",
+    "title": "Build An Image Caption Generator",
+    "url": "https://medium.freecodecamp.org/building-an-image-caption-generator-with-deep-learning-in-tensorflow-a142722e9b1f",
+    "catalog": "project-based-learning"
+  }
+}
