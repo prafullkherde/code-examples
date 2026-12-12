@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-12",
+  "lesson_title": "MCP Tool Catalog Validation",
+  "directory": "examples/2026-12-12-22-49/mcp-tool-catalog-validation",
+  "learning_level": "L4 - Retrieval and agent patterns",
+  "learning_goal": "Choose one compact RAG, MCP, memory, or agent-tool example rather than studying a full agent platform.",
+  "repository": {
+    "default_branch": "main",
+    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "full_name": "rohitg00/ai-engineering-from-scratch",
+    "language": "Python",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "node_id": "MDc6TGljZW5zZTEz",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "stargazers_count": 83092,
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+  },
+  "example": {
+    "code_files": [
+      {
+        "path": "certifications/google/lessons/25-mcp-tool-contracts/code/main.py",
+        "url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/certifications/google/lessons/25-mcp-tool-contracts/code/main.py"
+      }
+    ],
+    "matched_concepts": [
+      "mcp",
+      "tool"
+    ],
+    "matched_languages": [
+      "python"
+    ],
+    "path": "certifications/google/lessons/25-mcp-tool-contracts/code",
+    "readme_path": null,
+    "readme_url": null,
+    "source_overview": "Validate an MCP server tool catalog for Google Cloud agents. Companion validator for certifications/google/lessons/25-mcp-tool-contracts/docs/en.md.",
+    "source_overview_file": "certifications/google/lessons/25-mcp-tool-contracts/code/main.py",
+    "source_overview_url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/certifications/google/lessons/25-mcp-tool-contracts/code/main.py",
+    "test_files": [],
+    "title": "Code",
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/certifications/google/lessons/25-mcp-tool-contracts/code"
+  },
+  "generated_files": [
+    "README.md",
+    "src/example.py",
+    "tests/__init__.py",
+    "tests/test_example.py"
+  ],
+  "generated_at": "2026-12-12T22:49:35.354879+05:30",
+  "implementation_note": "Original teaching code informed by the linked discovery; not copied upstream code."
+}
