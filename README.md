@@ -40,6 +40,7 @@ lesson-concept folder.
 - [2026-12-09 20:40 — Basics of OOP (Roadmap - Java)](roadmap-lessons/2026-12-09-20-40/java-basics-of-oop/README.md)
 - [2026-12-11 12:45 — Introduction to Unit Testing with unittest (Roadmap - Python)](roadmap-lessons/2026-12-11-12-45/python-introduction-to-unit-testing-with-unittest/README.md)
 - [2026-12-11 23:57 — Dependency Injection in Plain Java (Roadmap - Java)](roadmap-lessons/2026-12-11-23-57/java-dependency-injection-in-plain-java/README.md)
+- [2026-12-12 12:41 — Generator Expressions (Roadmap - Python)](roadmap-lessons/2026-12-12-12-41/python-generator-expressions/README.md)
 ## Folder structure
 
 ```text
