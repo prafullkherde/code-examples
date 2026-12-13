@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "lesson_title": "Multi\u2011Source MCP Client Demo",
+  "directory": "examples/2026-12-13-22-05/multi-source-mcp-client-demo",
+  "learning_level": "L4 - Retrieval and agent patterns",
+  "learning_goal": "Choose one compact RAG, MCP, memory, or agent-tool example rather than studying a full agent platform.",
+  "repository": {
+    "default_branch": "main",
+    "description": "\u300a\u6df1\u5165\u7406\u89e3 AI Agent\uff1a\u8bbe\u8ba1\u539f\u7406\u4e0e\u5de5\u7a0b\u5b9e\u8df5\u300b\uff08\u674e\u535a\u6770 \u8457\uff09\u5f00\u6e90\u4e3b\u4ed3\u5e93\uff1a\u5168\u4e66\u6b63\u6587\u3001\u7f16\u8bd1\u7248 PDF \u4e0e\u6309\u7ae0\u914d\u5957\u4ee3\u7801",
+    "full_name": "bojieli/ai-agent-book",
+    "language": "Python",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "node_id": "MDc6TGljZW5zZTI=",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0"
+    },
+    "stargazers_count": 61450,
+    "url": "https://github.com/bojieli/ai-agent-book"
+  },
+  "example": {
+    "code_files": [
+      {
+        "path": "chapter9/browser-use-rpa/browser-use/examples/mcp/advanced_client.py",
+        "url": "https://github.com/bojieli/ai-agent-book/blob/main/chapter9/browser-use-rpa/browser-use/examples/mcp/advanced_client.py"
+      },
+      {
+        "path": "chapter9/browser-use-rpa/browser-use/examples/mcp/advanced_server.py",
+        "url": "https://github.com/bojieli/ai-agent-book/blob/main/chapter9/browser-use-rpa/browser-use/examples/mcp/advanced_server.py"
+      },
+      {
+        "path": "chapter9/browser-use-rpa/browser-use/examples/mcp/simple_client.py",
+        "url": "https://github.com/bojieli/ai-agent-book/blob/main/chapter9/browser-use-rpa/browser-use/examples/mcp/simple_client.py"
+      },
+      {
+        "path": "chapter9/browser-use-rpa/browser-use/examples/mcp/simple_server.py",
+        "url": "https://github.com/bojieli/ai-agent-book/blob/main/chapter9/browser-use-rpa/browser-use/examples/mcp/simple_server.py"
+      }
+    ],
+    "matched_concepts": [
+      "mcp"
+    ],
+    "matched_languages": [
+      "python"
+    ],
+    "path": "chapter9/browser-use-rpa/browser-use/examples/mcp",
+    "readme_path": null,
+    "readme_url": null,
+    "source_overview": "Advanced example: Using multiple MCP servers together. This example demonstrates how to: 1.",
+    "source_overview_file": "chapter9/browser-use-rpa/browser-use/examples/mcp/advanced_client.py",
+    "source_overview_url": "https://github.com/bojieli/ai-agent-book/blob/main/chapter9/browser-use-rpa/browser-use/examples/mcp/advanced_client.py",
+    "test_files": [],
+    "title": "Mcp",
+    "url": "https://github.com/bojieli/ai-agent-book/tree/main/chapter9/browser-use-rpa/browser-use/examples/mcp"
+  },
+  "generated_files": [
+    "README.md",
+    "src/example.py",
+    "tests/__init__.py",
+    "tests/test_example.py"
+  ],
+  "generated_at": "2026-12-13T22:05:41.930750+05:30",
+  "implementation_note": "Original teaching code informed by the linked discovery; not copied upstream code."
+}
