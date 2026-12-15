@@ -44,6 +44,7 @@ lesson-concept folder.
 - [2026-12-11 23:57 — Dependency Injection in Plain Java (Roadmap - Java)](roadmap-lessons/2026-12-11-23-57/java-dependency-injection-in-plain-java/README.md)
 - [2026-12-12 12:41 — Generator Expressions (Roadmap - Python)](roadmap-lessons/2026-12-12-12-41/python-generator-expressions/README.md)
 - [2026-12-12 22:34 — Java Modules (Beginner Lesson) (Roadmap - Java)](roadmap-lessons/2026-12-12-22-34/java-java-modules-beginner-lesson/README.md)
+- [2026-12-16 03:25 — Simple Logging Facade Example (Roadmap - Java)](roadmap-lessons/2026-12-16-03-25/java-simple-logging-facade-example/README.md)
 ## Folder structure
 
 ```text
