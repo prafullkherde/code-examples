@@ -21,11 +21,12 @@
     "roadmaps/python/content/pytest@3FDwJpesfelEyJrNWtm0V.md",
     "roadmaps/java/content/dependency-injection@zItXmuluDtl6HkTYQ7qMh.md",
     "roadmaps/python/content/generator-expressions@jnLIVRrWxcX3yq3Op91Vr.md",
-    "roadmaps/java/content/modules@kdxy8Zssnc5lJjdmjUyMc.md"
+    "roadmaps/java/content/modules@kdxy8Zssnc5lJjdmjUyMc.md",
+    "roadmaps/java/content/slf4j@LGlZHKqyQ-aWtHnhklhgn.md"
   ],
   "used_projects": [
     "https://github.com/langchain-ai/rag-from-scratch",
     "https://medium.freecodecamp.org/building-an-image-caption-generator-with-deep-learning-in-tensorflow-a142722e9b1f"
   ],
-  "last_successful_run": "2026-12-12T22:34:58.084511+05:30"
+  "last_successful_run": "2026-12-16T03:25:58.763895+05:30"
 }
