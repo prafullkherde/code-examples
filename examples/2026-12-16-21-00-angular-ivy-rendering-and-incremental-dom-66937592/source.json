@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "Ivy\u2011style Rendering Demo",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T21:00:07.571651+05:30",
+  "topic": {
+    "id": "angular/ivy-rendering",
+    "framework": "Angular",
+    "area": "Angular internals",
+    "title": "Ivy rendering and incremental DOM",
+    "sources": [
+      "https://angular.dev/guide/ivy"
+    ],
+    "outcome": "Trace a small component render through Ivy-style instructions without copying framework internals."
+  },
+  "topic_title": "Ivy rendering and incremental DOM",
+  "collection": "examples",
+  "directory": "examples/2026-12-16-21-00/angular-ivy-style-rendering-demo"
+}
