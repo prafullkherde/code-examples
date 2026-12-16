@@ -70,4 +70,14 @@ roadmap-lessons/
         ├── source.json
         ├── implementation source
         └── tests
+
+
+ui-lessons/
+└── YYYY-MM-DD-HH-MM/
+    └── <framework>-<lesson-concept>/
+        ├── README.md
+        ├── source.json
+        ├── package.json
+        ├── src/
+        └── tests/
 ```
