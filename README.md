@@ -10,10 +10,6 @@ lesson-concept folder.
 
 
 
-## UI lessons
-
-_No UI lessons published yet._
-
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
@@ -59,8 +55,8 @@ examples/
     └── <lesson-concept>/
         ├── README.md
         ├── source.json
-        ├── implementation source
-        └── tests
+        ├── implementation source or package.json
+        └── tests or src/
 
 
 roadmap-lessons/
@@ -70,14 +66,4 @@ roadmap-lessons/
         ├── source.json
         ├── implementation source
         └── tests
-
-
-ui-lessons/
-└── YYYY-MM-DD-HH-MM/
-    └── <framework>-<lesson-concept>/
-        ├── README.md
-        ├── source.json
-        ├── package.json
-        ├── src/
-        └── tests/
 ```
