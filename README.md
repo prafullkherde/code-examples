@@ -10,20 +10,10 @@ lesson-concept folder.
 
 
 
-## Daily examples
+## UI lessons
 
-- [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)
-- [2026-12-04 — Log Parser (L5 - Systems languages, Go)](examples/2026-12-04/learngo-log-parser/README.md)
+_No UI lessons published yet._
 
-- [2026-12-04 10:44 — Campaign idea generation (L3 - LLM application basics)](examples/2026-12-04-10-44/campaign-idea-generation/README.md)
-- [2026-12-04 11:00 — URL domain extraction (L3 - LLM application basics)](examples/2026-12-04-11-00/url-domain-extraction/README.md)
-- [2026-12-04 11:25 — kNN vector search (L4 - Retrieval and agent patterns)](examples/2026-12-04-11-25/knn-vector-search/README.md)
-- [2026-12-04 12:20 — Log Parser with Functions (L5 - Systems languages)](examples/2026-12-04-12-20/log-parser-with-functions/README.md)
-- [2026-12-05 15:20 — Method Overloading and Overriding (Roadmap - Java)](examples/2026-12-05-15-20/roadmap-java-method-overloading-and-overriding/README.md)
-- [2026-12-08 19:11 — Monte Carlo Tree Search for Tic‑Tac‑Toe (L1 - Foundational programming concepts)](examples/2026-12-08-19-11/monte-carlo-tree-search-for-tic-tac-toe/README.md)
-- [2026-12-09 20:56 — SARSA Reinforcement Learning Example (L1 - Foundational programming concepts)](examples/2026-12-09-20-56/sarsa-reinforcement-learning-example/README.md)
-- [2026-12-12 22:49 — MCP Tool Catalog Validation (L4 - Retrieval and agent patterns)](examples/2026-12-12-22-49/mcp-tool-catalog-validation/README.md)
-- [2026-12-13 22:05 — Multi‑Source MCP Client Demo (L4 - Retrieval and agent patterns)](examples/2026-12-13-22-05/multi-source-mcp-client-demo/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
@@ -46,6 +36,21 @@ lesson-concept folder.
 - [2026-12-12 22:34 — Java Modules (Beginner Lesson) (Roadmap - Java)](roadmap-lessons/2026-12-12-22-34/java-java-modules-beginner-lesson/README.md)
 - [2026-12-16 03:25 — Simple Logging Facade Example (Roadmap - Java)](roadmap-lessons/2026-12-16-03-25/java-simple-logging-facade-example/README.md)
 - [2026-12-16 12:36 — Gradle Basics in Java (Roadmap - Java)](roadmap-lessons/2026-12-16-12-36/java-gradle-basics-in-java/README.md)
+
+## Daily examples
+
+- [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)
+- [2026-12-04 — Log Parser (L5 - Systems languages, Go)](examples/2026-12-04/learngo-log-parser/README.md)
+
+- [2026-12-04 10:44 — Campaign idea generation (L3 - LLM application basics)](examples/2026-12-04-10-44/campaign-idea-generation/README.md)
+- [2026-12-04 11:00 — URL domain extraction (L3 - LLM application basics)](examples/2026-12-04-11-00/url-domain-extraction/README.md)
+- [2026-12-04 11:25 — kNN vector search (L4 - Retrieval and agent patterns)](examples/2026-12-04-11-25/knn-vector-search/README.md)
+- [2026-12-04 12:20 — Log Parser with Functions (L5 - Systems languages)](examples/2026-12-04-12-20/log-parser-with-functions/README.md)
+- [2026-12-05 15:20 — Method Overloading and Overriding (Roadmap - Java)](examples/2026-12-05-15-20/roadmap-java-method-overloading-and-overriding/README.md)
+- [2026-12-08 19:11 — Monte Carlo Tree Search for Tic‑Tac‑Toe (L1 - Foundational programming concepts)](examples/2026-12-08-19-11/monte-carlo-tree-search-for-tic-tac-toe/README.md)
+- [2026-12-09 20:56 — SARSA Reinforcement Learning Example (L1 - Foundational programming concepts)](examples/2026-12-09-20-56/sarsa-reinforcement-learning-example/README.md)
+- [2026-12-12 22:49 — MCP Tool Catalog Validation (L4 - Retrieval and agent patterns)](examples/2026-12-12-22-49/mcp-tool-catalog-validation/README.md)
+- [2026-12-13 22:05 — Multi‑Source MCP Client Demo (L4 - Retrieval and agent patterns)](examples/2026-12-13-22-05/multi-source-mcp-client-demo/README.md)
 ## Folder structure
 
 ```text
