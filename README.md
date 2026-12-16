@@ -10,10 +10,6 @@ lesson-concept folder.
 
 
 
-## UI lessons
-
-- [2026-12-16 — Ivy‑style Rendering Demo (Angular: Ivy rendering and incremental DOM)](examples/2026-12-16-21-00-angular-ivy-rendering-and-incremental-dom-66937592/README.md)
-
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
@@ -38,6 +34,7 @@ lesson-concept folder.
 - [2026-12-16 12:36 — Gradle Basics in Java (Roadmap - Java)](roadmap-lessons/2026-12-16-12-36/java-gradle-basics-in-java/README.md)
 
 - [2026-12-16 19:53 — Inheritance in Python (Roadmap - Python)](roadmap-lessons/2026-12-16-19-53/python-inheritance-in-python/README.md)
+- [2026-12-17 03:46 — Basic Syntax in Java (Roadmap - Java)](roadmap-lessons/2026-12-17-03-46/java-basic-syntax-in-java/README.md)
 ## AI and other examples
 
 - [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)
@@ -52,6 +49,10 @@ lesson-concept folder.
 - [2026-12-09 20:56 — SARSA Reinforcement Learning Example (L1 - Foundational programming concepts)](examples/2026-12-09-20-56/sarsa-reinforcement-learning-example/README.md)
 - [2026-12-12 22:49 — MCP Tool Catalog Validation (L4 - Retrieval and agent patterns)](examples/2026-12-12-22-49/mcp-tool-catalog-validation/README.md)
 - [2026-12-13 22:05 — Multi‑Source MCP Client Demo (L4 - Retrieval and agent patterns)](examples/2026-12-13-22-05/multi-source-mcp-client-demo/README.md)
+## UI lessons
+
+- [2026-12-16 — Ivy‑style Rendering Demo (Angular: Ivy rendering and incremental DOM)](examples/2026-12-16-21-00-angular-ivy-rendering-and-incremental-dom-66937592/README.md)
+
 ## Folder structure
 
 ```text
