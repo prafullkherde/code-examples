@@ -34,7 +34,7 @@ lesson-concept folder.
 - [2026-12-16 12:36 — Gradle Basics in Java (Roadmap - Java)](roadmap-lessons/2026-12-16-12-36/java-gradle-basics-in-java/README.md)
 
 - [2026-12-16 19:53 — Inheritance in Python (Roadmap - Python)](roadmap-lessons/2026-12-16-19-53/python-inheritance-in-python/README.md)
-## Daily examples
+## AI and other examples
 
 - [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)
 - [2026-12-04 — Log Parser (L5 - Systems languages, Go)](examples/2026-12-04/learngo-log-parser/README.md)
