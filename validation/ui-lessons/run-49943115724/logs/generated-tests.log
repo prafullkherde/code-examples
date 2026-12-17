@@ -1,0 +1,14 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+PASS tests/index.test.ts
+  UserCard component contract
+    ✓ renders with required props only (2 ms)
+    ✓ renders with optional email prop
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        2.093 s
+Ran all test suites.

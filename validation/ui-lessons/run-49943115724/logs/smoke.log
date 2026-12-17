@@ -1,0 +1,11 @@
+
+> start
+> tsx src/index.ts
+
+{
+  "type": "UserCard",
+  "props": {
+    "name": "Alice",
+    "age": 30
+  }
+}

@@ -4,7 +4,8 @@
     "angular/ivy-rendering",
     "angular/change-detection",
     "angular/zone-js",
-    "angular/signals"
+    "angular/signals",
+    "shared/typescript-type-safety"
   ],
-  "last_successful_run": "2026-12-17T06:08:00.275376+05:30"
+  "last_successful_run": "2026-12-17T06:24:00.206779+05:30"
 }

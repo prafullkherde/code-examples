@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Shared",
+  "lesson_title": "ES6 & TypeScript Type\u2011Safe UI Contracts",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:24:00.206779+05:30",
+  "topic": {
+    "id": "shared/typescript-type-safety",
+    "framework": "Shared",
+    "area": "JavaScript and TypeScript",
+    "title": "ES6 and TypeScript type-safe UI contracts",
+    "sources": [
+      "https://www.typescriptlang.org/docs/handbook/2/generics.html",
+      "https://www.typescriptlang.org/docs/handbook/utility-types.html",
+      "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+    ],
+    "outcome": "Use generics, utility types, decorators, and modern JavaScript syntax in a typed UI boundary."
+  },
+  "topic_title": "ES6 and TypeScript type-safe UI contracts",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-17-06-24/shared-es6-typescript-type-safe-ui-contracts"
+}
