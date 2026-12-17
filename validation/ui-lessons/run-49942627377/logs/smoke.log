@@ -1,0 +1,8 @@
+
+> start
+> tsx src/index.ts
+
+count = 1
+[zone] render: count = 1
+count = 1
+[zone-less] render: count = 1

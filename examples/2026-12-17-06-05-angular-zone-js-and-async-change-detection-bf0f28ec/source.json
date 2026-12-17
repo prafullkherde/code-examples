@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "Zone\u2011less async rendering example",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:05:02.885409+05:30",
+  "topic": {
+    "id": "angular/zone-js",
+    "framework": "Angular",
+    "area": "Angular internals",
+    "title": "Zone.js and async change detection",
+    "sources": [
+      "https://angular.dev/guide/zoneless"
+    ],
+    "outcome": "Explain how async task notifications influence rendering and how zoneless change detection changes the contract."
+  },
+  "topic_title": "Zone.js and async change detection",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-17-06-05/angular-zone-less-async-rendering-example"
+}
