@@ -36,6 +36,7 @@ lesson-concept folder.
 - [2026-12-16 19:53 — Inheritance in Python (Roadmap - Python)](roadmap-lessons/2026-12-16-19-53/python-inheritance-in-python/README.md)
 - [2026-12-17 03:46 — Basic Syntax in Java (Roadmap - Java)](roadmap-lessons/2026-12-17-03-46/java-basic-syntax-in-java/README.md)
 - [2026-12-17 14:10 — Play Framework Basics (Conceptual Introduction) (Roadmap - Java)](roadmap-lessons/2026-12-17-14-10/java-play-framework-basics-conceptual-introduction/README.md)
+- [2026-12-18 00:43 — File Operations (Conceptual Simulation) (Roadmap - Java)](roadmap-lessons/2026-12-18-00-43/java-file-operations-conceptual-simulation/README.md)
 ## AI and other examples
 
 - [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)
