@@ -1,0 +1,19 @@
+{
+  "workflow_run_id": "49942179297",
+  "commit_sha": "f6d2a8fe211c042cf4e492a10710bccbefa4548d",
+  "topic_id": "angular/change-detection",
+  "contract_version": 1,
+  "failure_stage": null,
+  "first_failure": "",
+  "retry_result": "not-needed",
+  "timestamp": "2026-12-17T06:02:07.901040+05:30",
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/49942179297",
+  "outcomes": {
+    "install": "success",
+    "typecheck": "success",
+    "contract_setup": "success",
+    "contract": "success",
+    "smoke": "success",
+    "generated_tests": "success"
+  }
+}

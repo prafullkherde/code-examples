@@ -1,0 +1,8 @@
+
+> start
+> tsx src/index.ts
+
+Initial render counts: { default: 1, onPush: 1 }
+After defaultComponent.mutateInput(): { default: 2, onPush: 1 }
+After onPushComponent.mutateInput(): { default: 2, onPush: 1 }
+After onPushComponent.replaceInput(): { default: 2, onPush: 2 }
