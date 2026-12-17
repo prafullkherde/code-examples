@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "Default vs OnPush Change Detection Demo",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:02:07.901040+05:30",
+  "topic": {
+    "id": "angular/change-detection",
+    "framework": "Angular",
+    "area": "Angular internals",
+    "title": "Default and OnPush change detection",
+    "sources": [
+      "https://angular.dev/best-practices/skipping-subtrees"
+    ],
+    "outcome": "Compare Default and OnPush update boundaries with deterministic component state.",
+    "contract": {
+      "version": 1,
+      "categories": [
+        "state-transition",
+        "reference-identity",
+        "determinism"
+      ],
+      "required_exports": [
+        "createChangeDetectionDemo"
+      ],
+      "interface": "createChangeDetectionDemo() returns { defaultComponent, onPushComponent }, each with renderCount, mutateInput(), and replaceInput().",
+      "invariants": [
+        "Each component starts with renderCount equal to 1.",
+        "mutateInput() increments the Default component renderCount.",
+        "mutateInput() does not increment the OnPush component renderCount.",
+        "replaceInput() increments the OnPush component renderCount."
+      ]
+    }
+  },
+  "topic_title": "Default and OnPush change detection",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-17-06-02/angular-default-vs-onpush-change-detection-demo"
+}

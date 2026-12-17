@@ -1,7 +1,8 @@
 {
   "schema_version": 1,
   "used_topics": [
-    "angular/ivy-rendering"
+    "angular/ivy-rendering",
+    "angular/change-detection"
   ],
-  "last_successful_run": "2026-12-16T21:00:07.571651+05:30"
+  "last_successful_run": "2026-12-17T06:02:07.901040+05:30"
 }
