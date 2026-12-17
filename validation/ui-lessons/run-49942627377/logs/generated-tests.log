@@ -1,0 +1,14 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+PASS tests/index.test.ts
+  Zone‑less async rendering
+    ✓ auto‑notify when useZone is true (7 ms)
+    ✓ manual notify when useZone is false (5 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        2.345 s
+Ran all test suites.

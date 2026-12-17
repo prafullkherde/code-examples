@@ -15,6 +15,7 @@ lesson-concept folder.
 - [2026-12-16 — Ivy‑style Rendering Demo (Angular: Ivy rendering and incremental DOM)](examples/2026-12-16-21-00-angular-ivy-rendering-and-incremental-dom-66937592/README.md)
 
 - [2026-12-17 — Default vs OnPush Change Detection Demo (Angular: Default and OnPush change detection)](examples/2026-12-17-06-02-angular-default-and-onpush-change-detection-34b1b585/README.md)
+- [2026-12-17 — Zone‑less async rendering example (Angular: Zone.js and async change detection)](examples/2026-12-17-06-05-angular-zone-js-and-async-change-detection-bf0f28ec/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
