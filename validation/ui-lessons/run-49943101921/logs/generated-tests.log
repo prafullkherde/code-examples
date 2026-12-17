@@ -1,0 +1,4 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+

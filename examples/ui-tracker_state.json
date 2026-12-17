@@ -3,7 +3,8 @@
   "used_topics": [
     "angular/ivy-rendering",
     "angular/change-detection",
-    "angular/zone-js"
+    "angular/zone-js",
+    "angular/signals"
   ],
-  "last_successful_run": "2026-12-17T06:05:02.885409+05:30"
+  "last_successful_run": "2026-12-17T06:08:00.275376+05:30"
 }

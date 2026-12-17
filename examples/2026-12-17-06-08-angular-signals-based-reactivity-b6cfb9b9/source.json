@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "Signals-based Reactivity Lesson",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:08:00.275376+05:30",
+  "topic": {
+    "id": "angular/signals",
+    "framework": "Angular",
+    "area": "Angular internals",
+    "title": "Signals-based reactivity",
+    "sources": [
+      "https://angular.dev/guide/signals"
+    ],
+    "outcome": "Build a small signal/computed/effect model and identify where dependencies are tracked."
+  },
+  "topic_title": "Signals-based reactivity",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-17-06-08/angular-signals-based-reactivity-lesson"
+}
