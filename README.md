@@ -50,6 +50,7 @@ lesson-concept folder.
 - [2026-12-09 20:56 — SARSA Reinforcement Learning Example (L1 - Foundational programming concepts)](examples/2026-12-09-20-56/sarsa-reinforcement-learning-example/README.md)
 - [2026-12-12 22:49 — MCP Tool Catalog Validation (L4 - Retrieval and agent patterns)](examples/2026-12-12-22-49/mcp-tool-catalog-validation/README.md)
 - [2026-12-13 22:05 — Multi‑Source MCP Client Demo (L4 - Retrieval and agent patterns)](examples/2026-12-13-22-05/multi-source-mcp-client-demo/README.md)
+- [2026-12-17 14:20 — Function Dispatch Example (L1 - Foundational programming concepts)](examples/2026-12-17-14-20/function-dispatch-example/README.md)
 ## UI lessons
 
 - [2026-12-16 — Ivy‑style Rendering Demo (Angular: Ivy rendering and incremental DOM)](examples/2026-12-16-21-00-angular-ivy-rendering-and-incremental-dom-66937592/README.md)

@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-17",
+  "lesson_title": "Function Dispatch Example",
+  "directory": "examples/2026-12-17-14-20/function-dispatch-example",
+  "learning_level": "L1 - Foundational programming concepts",
+  "learning_goal": "Study one small implementation of a foundational concept, such as arrays, functions, loops, parsing, recursion, or variables.",
+  "repository": {
+    "default_branch": "main",
+    "description": "Java Swing example.",
+    "full_name": "aterai/java-swing-tips",
+    "language": "Java",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "node_id": "MDc6TGljZW5zZTEz",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "stargazers_count": 623,
+    "url": "https://github.com/aterai/java-swing-tips"
+  },
+  "example": {
+    "code_files": [
+      {
+        "path": "examples/FunctionKeyStartEditing/src/java/example/MainPanel.java",
+        "url": "https://github.com/aterai/java-swing-tips/blob/main/examples/FunctionKeyStartEditing/src/java/example/MainPanel.java"
+      }
+    ],
+    "matched_concepts": [
+      "function"
+    ],
+    "matched_languages": [
+      "java"
+    ],
+    "path": "examples/FunctionKeyStartEditing/src/java/example",
+    "readme_path": null,
+    "readme_url": null,
+    "source_overview": "return super.processKeyBinding(ks, e, condition, pressed);",
+    "source_overview_file": "examples/FunctionKeyStartEditing/src/java/example/MainPanel.java",
+    "source_overview_url": "https://github.com/aterai/java-swing-tips/blob/main/examples/FunctionKeyStartEditing/src/java/example/MainPanel.java",
+    "test_files": [],
+    "title": "Java",
+    "url": "https://github.com/aterai/java-swing-tips/tree/main/examples/FunctionKeyStartEditing/src/java/example"
+  },
+  "generated_files": [
+    "README.md",
+    "src/example.py",
+    "tests/__init__.py",
+    "tests/test_example.py"
+  ],
+  "generated_at": "2026-12-17T14:20:19.035900+05:30",
+  "implementation_note": "Original teaching code informed by the linked discovery; not copied upstream code."
+}
