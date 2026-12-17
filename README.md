@@ -16,6 +16,7 @@ lesson-concept folder.
 
 - [2026-12-17 — Default vs OnPush Change Detection Demo (Angular: Default and OnPush change detection)](examples/2026-12-17-06-02-angular-default-and-onpush-change-detection-34b1b585/README.md)
 - [2026-12-17 — Zone‑less async rendering example (Angular: Zone.js and async change detection)](examples/2026-12-17-06-05-angular-zone-js-and-async-change-detection-bf0f28ec/README.md)
+- [2026-12-17 — Signals-based Reactivity Lesson (Angular: Signals-based reactivity)](examples/2026-12-17-06-08-angular-signals-based-reactivity-b6cfb9b9/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
