@@ -1,0 +1,6 @@
+
+> start
+> tsx src/index.ts
+
+[LogCreation] Creating instance of Greeter
+Hello, World!
