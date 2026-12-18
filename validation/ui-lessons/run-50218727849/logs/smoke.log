@@ -1,0 +1,5 @@
+
+> start
+> tsx src/index.ts
+
+[Host] Rendering RemoteWidget with message: Hello from Remote!

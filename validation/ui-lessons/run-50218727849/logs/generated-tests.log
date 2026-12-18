@@ -1,0 +1,21 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+FAIL tests/index.test.ts
+  ● Test suite failed to run
+
+    [96mtests/index.test.ts[0m:[93m12[0m:[93m13[0m - [91merror[0m[90m TS7031: [0mBinding element 'msg' implicitly has an 'any' type.
+
+    [7m12[0m     render({msg, logger}) {
+    [7m  [0m [91m            ~~~[0m
+    [96mtests/index.test.ts[0m:[93m12[0m:[93m18[0m - [91merror[0m[90m TS7031: [0mBinding element 'logger' implicitly has an 'any' type.
+
+    [7m12[0m     render({msg, logger}) {
+    [7m  [0m [91m                 ~~~~~~[0m
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        2.731 s
+Ran all test suites.

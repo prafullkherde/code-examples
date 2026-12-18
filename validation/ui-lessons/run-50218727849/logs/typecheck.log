@@ -1,0 +1,8 @@
+
+> typecheck
+> tsc --noEmit
+
+src/index.ts(41,11): error TS7031: Binding element 'message' implicitly has an 'any' type.
+src/index.ts(41,20): error TS7031: Binding element 'logger' implicitly has an 'any' type.
+tests/index.test.ts(12,13): error TS7031: Binding element 'msg' implicitly has an 'any' type.
+tests/index.test.ts(12,18): error TS7031: Binding element 'logger' implicitly has an 'any' type.
