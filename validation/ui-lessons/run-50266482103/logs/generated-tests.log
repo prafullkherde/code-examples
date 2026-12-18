@@ -1,0 +1,30 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+FAIL tests/index.test.ts
+  ● Test suite failed to run
+
+    [96msrc/index.ts[0m:[93m18[0m:[93m118[0m - [91merror[0m[90m TS2554: [0mExpected 1-3 arguments, but got 4.
+
+    [7m18[0m export const label = (forId:string, text:string)=>new ElementNode('label',{for:forId},[new ElementNode('#text',{},[],text)]);
+    [7m  [0m [91m                                                                                                                     ~~~~[0m
+    [96msrc/index.ts[0m:[93m20[0m:[93m132[0m - [91merror[0m[90m TS2554: [0mExpected 1-3 arguments, but got 4.
+
+    [7m20[0m export const button = (type:string='submit', text:string='Submit')=>new ElementNode('button',{type},[new ElementNode('#text',{},[],text)]);
+    [7m  [0m [91m                                                                                                                                   ~~~~[0m
+    [96msrc/index.ts[0m:[93m23[0m:[93m1[0m - [91merror[0m[90m TS7053: [0mElement implicitly has an 'any' type because expression of type '"renderText"' can't be used to index type 'ElementNode'.
+      Property 'renderText' does not exist on type 'ElementNode'.
+
+    [7m23[0m ElementNode.prototype['renderText'] = function(text:string, indent:number){
+    [7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+    [96msrc/index.ts[0m:[93m28[0m:[93m39[0m - [91merror[0m[90m TS2339: [0mProperty 'renderText' does not exist on type 'ElementNode'.
+
+    [7m28[0m   if (this.tag==='#text') return this.renderText((this as any).children[0]||'', indent);
+    [7m  [0m [91m                                      ~~~~~~~~~~[0m
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        2.153 s
+Ran all test suites.

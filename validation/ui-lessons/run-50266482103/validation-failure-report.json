@@ -1,0 +1,19 @@
+{
+  "workflow_run_id": "50266482103",
+  "commit_sha": "0bba56b31c3ebded35c182f6254b96c6765e07df",
+  "topic_id": "shared/html-semantics",
+  "contract_version": null,
+  "failure_stage": "typecheck",
+  "first_failure": "src/index.ts(18,118): error TS2554: Expected 1-3 arguments, but got 4.",
+  "retry_result": "not-attempted",
+  "timestamp": "2026-12-18T14:58:37.670518+05:30",
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/50266482103",
+  "outcomes": {
+    "install": "success",
+    "typecheck": "failure",
+    "contract_setup": "success",
+    "contract": "success",
+    "smoke": "success",
+    "generated_tests": "failure"
+  }
+}
