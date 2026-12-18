@@ -1,0 +1,14 @@
+{
+  "workflow_run_id": "50218412838",
+  "commit_sha": "331d2c85756b10281d48a3aed0a7ca1b8872042b",
+  "topic_id": "shared/typescript-decorators",
+  "topic_title": "TypeScript decorators and metadata boundaries",
+  "failure_stage": "generation",
+  "first_failure": "RuntimeError: Generated UI lesson failed validation: Generated TypeScript file uses a forbidden API: src/index.ts:23 ('function (')",
+  "retry_result": "attempted-up-to-3",
+  "timestamp": null,
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/50218412838",
+  "outcomes": {
+    "generation": "failure"
+  }
+}
