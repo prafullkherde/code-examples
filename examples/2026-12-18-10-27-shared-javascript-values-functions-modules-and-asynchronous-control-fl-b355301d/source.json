@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Shared",
+  "lesson_title": "In\u2011memory JavaScript Runtime Model for UI Developers",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:27:58.308066+05:30",
+  "topic": {
+    "id": "shared/javascript-language",
+    "framework": "Shared",
+    "area": "Web foundations",
+    "title": "JavaScript values, functions, modules, and asynchronous control flow",
+    "sources": [
+      "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+      "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules",
+      "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous"
+    ],
+    "outcome": "Model the language primitives and event-loop boundaries that UI frameworks build on."
+  },
+  "topic_title": "JavaScript values, functions, modules, and asynchronous control flow",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-18-10-27/shared-in-memory-javascript-runtime-model-for-ui-developers"
+}
