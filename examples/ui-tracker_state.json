@@ -8,7 +8,8 @@
     "shared/typescript-type-safety",
     "shared/typescript-decorators",
     "angular/module-federation",
-    "angular/native-federation"
+    "angular/native-federation",
+    "react/module-federation"
   ],
-  "last_successful_run": "2026-12-18T09:13:38.500411+05:30"
+  "last_successful_run": "2026-12-18T09:23:22.694417+05:30"
 }

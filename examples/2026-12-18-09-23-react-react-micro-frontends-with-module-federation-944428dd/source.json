@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "React",
+  "lesson_title": "React Module Federation \u2013 In\u2011Memory Lesson",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:23:22.694417+05:30",
+  "topic": {
+    "id": "react/module-federation",
+    "framework": "React",
+    "area": "Architecture",
+    "title": "React micro-frontends with Module Federation",
+    "sources": [
+      "https://webpack.js.org/concepts/module-federation/"
+    ],
+    "outcome": "Design a React host/remote integration without coupling application state to deployment boundaries."
+  },
+  "topic_title": "React micro-frontends with Module Federation",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-18-09-23/react-react-module-federation-in-memory-lesson"
+}

@@ -1,0 +1,15 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+PASS tests/index.test.ts
+  Module Federation in‑memory demo
+    ✓ host can load remote and use its API (1 ms)
+    ✓ remote contract enforces correct types
+    ✓ registering a duplicate remote throws (4 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        2.508 s
+Ran all test suites.
