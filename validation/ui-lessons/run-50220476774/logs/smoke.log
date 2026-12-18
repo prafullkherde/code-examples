@@ -1,0 +1,5 @@
+
+> start
+> tsx src/index.ts
+
+Final counter value: 2
