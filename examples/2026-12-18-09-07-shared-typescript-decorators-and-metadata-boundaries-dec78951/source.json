@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Shared",
+  "lesson_title": "TypeScript Decorators and Metadata Boundaries",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:07:33.298973+05:30",
+  "topic": {
+    "id": "shared/typescript-decorators",
+    "framework": "Shared",
+    "area": "JavaScript and TypeScript",
+    "title": "TypeScript decorators and metadata boundaries",
+    "sources": [
+      "https://www.typescriptlang.org/docs/handbook/decorators.html"
+    ],
+    "outcome": "Distinguish standard decorators from framework metadata and keep decorated APIs type-safe."
+  },
+  "topic_title": "TypeScript decorators and metadata boundaries",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-18-09-07/shared-typescript-decorators-and-metadata-boundaries"
+}

@@ -1,0 +1,35 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+FAIL tests/index.test.ts
+  LogCreation decorator
+    ✓ logs once per instance creation (2 ms)
+    ✕ stores and retrieves metadata (2 ms)
+    ✓ instance retains original type (1 ms)
+
+  ● LogCreation decorator › stores and retrieves metadata
+
+    expect(received).toHaveProperty(path, value)
+
+    Expected path: "friendlyName"
+    Received path: []
+
+    Expected value: "Greeter"
+    Received value: {}
+
+    [0m [90m 24 |[39m   test([32m'stores and retrieves metadata'[39m[33m,[39m () [33m=>[39m {
+     [90m 25 |[39m     [36mconst[39m meta [33m=[39m getMetadata([33mGreeter[39m)[33m;[39m
+    [31m[1m>[22m[39m[90m 26 |[39m     expect(meta)[33m.[39mtoHaveProperty([32m'friendlyName'[39m[33m,[39m [32m'Greeter'[39m)[33m;[39m
+     [90m    |[39m                  [31m[1m^[22m[39m
+     [90m 27 |[39m   })[33m;[39m
+     [90m 28 |[39m
+     [90m 29 |[39m   test([32m'instance retains original type'[39m[33m,[39m () [33m=>[39m {[0m
+
+      at Object.<anonymous> (tests/index.test.ts:26:18)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 2 passed, 3 total
+Snapshots:   0 total
+Time:        3.189 s
+Ran all test suites.

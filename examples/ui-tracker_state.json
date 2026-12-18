@@ -5,7 +5,8 @@
     "angular/change-detection",
     "angular/zone-js",
     "angular/signals",
-    "shared/typescript-type-safety"
+    "shared/typescript-type-safety",
+    "shared/typescript-decorators"
   ],
-  "last_successful_run": "2026-12-17T06:24:00.206779+05:30"
+  "last_successful_run": "2026-12-18T09:07:33.298973+05:30"
 }
