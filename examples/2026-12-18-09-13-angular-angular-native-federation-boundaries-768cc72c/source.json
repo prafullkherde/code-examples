@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "Angular Native Federation Boundaries Lesson",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:13:38.500411+05:30",
+  "topic": {
+    "id": "angular/native-federation",
+    "framework": "Angular",
+    "area": "Architecture",
+    "title": "Angular Native Federation boundaries",
+    "sources": [
+      "https://www.angulararchitects.io/en/blog/native-federation-with-angular/"
+    ],
+    "outcome": "Compare browser-native module loading with bundler-based federation and define safe remote contracts."
+  },
+  "topic_title": "Angular Native Federation boundaries",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-18-09-13/angular-angular-native-federation-boundaries-lesson"
+}

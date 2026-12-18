@@ -20,6 +20,7 @@ lesson-concept folder.
 - [2026-12-17 — ES6 & TypeScript Type‑Safe UI Contracts (Shared: ES6 and TypeScript type-safe UI contracts)](examples/2026-12-17-06-24-shared-es6-and-typescript-type-safe-ui-contracts-a147a77e/README.md)
 - [2026-12-18 — TypeScript Decorators and Metadata Boundaries (Shared: TypeScript decorators and metadata boundaries)](examples/2026-12-18-09-07-shared-typescript-decorators-and-metadata-boundaries-dec78951/README.md)
 - [2026-12-18 — Angular Module Federation – Conceptual TypeScript Lesson (Angular: Angular micro-frontends with Module Federation)](examples/2026-12-18-09-09-angular-angular-micro-frontends-with-module-federation-a750b342/README.md)
+- [2026-12-18 — Angular Native Federation Boundaries Lesson (Angular: Angular Native Federation boundaries)](examples/2026-12-18-09-13-angular-angular-native-federation-boundaries-768cc72c/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)

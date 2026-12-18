@@ -7,7 +7,8 @@
     "angular/signals",
     "shared/typescript-type-safety",
     "shared/typescript-decorators",
-    "angular/module-federation"
+    "angular/module-federation",
+    "angular/native-federation"
   ],
-  "last_successful_run": "2026-12-18T09:09:16.049068+05:30"
+  "last_successful_run": "2026-12-18T09:13:38.500411+05:30"
 }
