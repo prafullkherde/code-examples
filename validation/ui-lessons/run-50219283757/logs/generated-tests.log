@@ -1,0 +1,15 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+PASS tests/index.test.ts
+  Native federation contract
+    ✓ loads user remote and returns correct data (1 ms)
+    ✓ loads product remote and returns correct data
+    ✓ returns undefined for unknown remote (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        2.444 s
+Ran all test suites.
