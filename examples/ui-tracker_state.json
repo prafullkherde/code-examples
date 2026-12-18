@@ -9,7 +9,8 @@
     "shared/typescript-decorators",
     "angular/module-federation",
     "angular/native-federation",
-    "react/module-federation"
+    "react/module-federation",
+    "shared/javascript-language"
   ],
-  "last_successful_run": "2026-12-18T09:23:22.694417+05:30"
+  "last_successful_run": "2026-12-18T10:27:58.308066+05:30"
 }

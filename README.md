@@ -22,6 +22,7 @@ lesson-concept folder.
 - [2026-12-18 — Angular Module Federation – Conceptual TypeScript Lesson (Angular: Angular micro-frontends with Module Federation)](examples/2026-12-18-09-09-angular-angular-micro-frontends-with-module-federation-a750b342/README.md)
 - [2026-12-18 — Angular Native Federation Boundaries Lesson (Angular: Angular Native Federation boundaries)](examples/2026-12-18-09-13-angular-angular-native-federation-boundaries-768cc72c/README.md)
 - [2026-12-18 — React Module Federation – In‑Memory Lesson (React: React micro-frontends with Module Federation)](examples/2026-12-18-09-23-react-react-micro-frontends-with-module-federation-944428dd/README.md)
+- [2026-12-18 — In‑memory JavaScript Runtime Model for UI Developers (Shared: JavaScript values, functions, modules, and asynchronous control flow)](examples/2026-12-18-10-27-shared-javascript-values-functions-modules-and-asynchronous-control-fl-b355301d/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
