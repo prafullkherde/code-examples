@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Shared",
+  "lesson_title": "Semantic Form Builder Lesson",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:58:37.670518+05:30",
+  "topic": {
+    "id": "shared/html-semantics",
+    "framework": "Shared",
+    "area": "Web foundations",
+    "title": "HTML semantics, forms, and accessible document structure",
+    "sources": [
+      "https://developer.mozilla.org/en-US/docs/Glossary/Semantics",
+      "https://developer.mozilla.org/en-US/docs/Learn/Forms",
+      "https://www.w3.org/WAI/fundamentals/accessibility-intro/"
+    ],
+    "outcome": "Choose semantic elements and form relationships that preserve meaning, keyboard access, and assistive-technology behavior."
+  },
+  "topic_title": "HTML semantics, forms, and accessible document structure",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-18-14-58/shared-semantic-form-builder-lesson"
+}
