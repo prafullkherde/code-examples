@@ -1,0 +1,14 @@
+{
+  "workflow_run_id": "50225210200",
+  "commit_sha": "feb0518aba73a8074dc48e2ec12c0ca2e410c0ce",
+  "topic_id": "shared/javascript-language",
+  "topic_title": "JavaScript values, functions, modules, and asynchronous control flow",
+  "failure_stage": "generation",
+  "first_failure": "RuntimeError: Generated UI lesson failed validation: UI README Video storyboard must contain 3 scenes with narration, visual, and code moment details",
+  "retry_result": "attempted-up-to-3",
+  "timestamp": null,
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/50225210200",
+  "outcomes": {
+    "generation": "failure"
+  }
+}
