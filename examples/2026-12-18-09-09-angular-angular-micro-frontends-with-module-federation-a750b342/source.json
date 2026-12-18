@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "Angular Module Federation \u2013 Conceptual TypeScript Lesson",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:09:16.049068+05:30",
+  "topic": {
+    "id": "angular/module-federation",
+    "framework": "Angular",
+    "area": "Architecture",
+    "title": "Angular micro-frontends with Module Federation",
+    "sources": [
+      "https://webpack.js.org/concepts/module-federation/"
+    ],
+    "outcome": "Model host/remote contracts and shared dependency boundaries for a micro-frontend."
+  },
+  "topic_title": "Angular micro-frontends with Module Federation",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-18-09-09/angular-angular-module-federation-conceptual-typescript-lesson"
+}
