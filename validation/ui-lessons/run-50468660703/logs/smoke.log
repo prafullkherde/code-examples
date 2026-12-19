@@ -1,0 +1,5 @@
+
+> start
+> tsx src/index.ts
+
+{ root: 0, header: 200, content: 0, article: 0, sidebar: 100 }

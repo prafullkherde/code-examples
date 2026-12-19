@@ -1,0 +1,19 @@
+{
+  "workflow_run_id": "50468660703",
+  "commit_sha": "0de80bb5b817bb2833531f6fb95ff884d2488839",
+  "topic_id": "shared/css-layout",
+  "contract_version": null,
+  "failure_stage": "typecheck",
+  "first_failure": "src/index.ts(15,5): error TS2322: Type 'number | undefined' is not assignable to type 'number'.",
+  "retry_result": "not-attempted",
+  "timestamp": "2026-12-19T14:35:24.418579+05:30",
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/50468660703",
+  "outcomes": {
+    "install": "success",
+    "typecheck": "failure",
+    "contract_setup": "success",
+    "contract": "success",
+    "smoke": "success",
+    "generated_tests": "failure"
+  }
+}

@@ -11,7 +11,8 @@
     "angular/native-federation",
     "react/module-federation",
     "shared/javascript-language",
-    "shared/html-semantics"
+    "shared/html-semantics",
+    "shared/css-layout"
   ],
-  "last_successful_run": "2026-12-18T14:58:37.670518+05:30"
+  "last_successful_run": "2026-12-19T14:35:24.418579+05:30"
 }
