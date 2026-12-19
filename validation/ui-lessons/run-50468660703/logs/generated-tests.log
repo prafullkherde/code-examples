@@ -1,0 +1,23 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+FAIL tests/index.test.ts
+  ● Test suite failed to run
+
+    [96msrc/index.ts[0m:[93m15[0m:[93m5[0m - [91merror[0m[90m TS2322: [0mType 'number | undefined' is not assignable to type 'number'.
+      Type 'undefined' is not assignable to type 'number'.
+
+    [7m15[0m     width: style?.width,
+    [7m  [0m [91m    ~~~~~[0m
+
+      [96msrc/index.ts[0m:[93m2[0m:[93m3[0m
+        [7m2[0m   width?: number; // explicit content width in pixels
+        [7m [0m [96m  ~~~~~[0m
+        The expected type comes from property 'width' which is declared here on type 'Required<Style>'
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        2.524 s
+Ran all test suites.

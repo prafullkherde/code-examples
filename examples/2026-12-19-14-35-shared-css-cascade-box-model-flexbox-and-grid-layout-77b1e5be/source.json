@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Shared",
+  "lesson_title": "CSS Layout Fundamentals in TypeScript",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T14:35:24.418579+05:30",
+  "topic": {
+    "id": "shared/css-layout",
+    "framework": "Shared",
+    "area": "Web foundations",
+    "title": "CSS cascade, box model, Flexbox, and Grid layout",
+    "sources": [
+      "https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance",
+      "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox",
+      "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grids"
+    ],
+    "outcome": "Explain how cascade and layout constraints turn a component structure into a responsive visual result."
+  },
+  "topic_title": "CSS cascade, box model, Flexbox, and Grid layout",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-19-14-35/shared-css-layout-fundamentals-in-typescript"
+}
