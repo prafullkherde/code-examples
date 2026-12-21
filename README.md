@@ -10,21 +10,6 @@ lesson-concept folder.
 
 
 
-## UI lessons
-
-- [2026-12-16 — Ivy‑style Rendering Demo (Angular: Ivy rendering and incremental DOM)](examples/2026-12-16-21-00-angular-ivy-rendering-and-incremental-dom-66937592/README.md)
-
-- [2026-12-17 — Default vs OnPush Change Detection Demo (Angular: Default and OnPush change detection)](examples/2026-12-17-06-02-angular-default-and-onpush-change-detection-34b1b585/README.md)
-- [2026-12-17 — Zone‑less async rendering example (Angular: Zone.js and async change detection)](examples/2026-12-17-06-05-angular-zone-js-and-async-change-detection-bf0f28ec/README.md)
-- [2026-12-17 — Signals-based Reactivity Lesson (Angular: Signals-based reactivity)](examples/2026-12-17-06-08-angular-signals-based-reactivity-b6cfb9b9/README.md)
-- [2026-12-17 — ES6 & TypeScript Type‑Safe UI Contracts (Shared: ES6 and TypeScript type-safe UI contracts)](examples/2026-12-17-06-24-shared-es6-and-typescript-type-safe-ui-contracts-a147a77e/README.md)
-- [2026-12-18 — TypeScript Decorators and Metadata Boundaries (Shared: TypeScript decorators and metadata boundaries)](examples/2026-12-18-09-07-shared-typescript-decorators-and-metadata-boundaries-dec78951/README.md)
-- [2026-12-18 — Angular Module Federation – Conceptual TypeScript Lesson (Angular: Angular micro-frontends with Module Federation)](examples/2026-12-18-09-09-angular-angular-micro-frontends-with-module-federation-a750b342/README.md)
-- [2026-12-18 — Angular Native Federation Boundaries Lesson (Angular: Angular Native Federation boundaries)](examples/2026-12-18-09-13-angular-angular-native-federation-boundaries-768cc72c/README.md)
-- [2026-12-18 — React Module Federation – In‑Memory Lesson (React: React micro-frontends with Module Federation)](examples/2026-12-18-09-23-react-react-micro-frontends-with-module-federation-944428dd/README.md)
-- [2026-12-18 — In‑memory JavaScript Runtime Model for UI Developers (Shared: JavaScript values, functions, modules, and asynchronous control flow)](examples/2026-12-18-10-27-shared-javascript-values-functions-modules-and-asynchronous-control-fl-b355301d/README.md)
-- [2026-12-18 — Semantic Form Builder Lesson (Shared: HTML semantics, forms, and accessible document structure)](examples/2026-12-18-14-58-shared-html-semantics-forms-and-accessible-document-structure-87c371c8/README.md)
-- [2026-12-19 — CSS Layout Fundamentals in TypeScript (Shared: CSS cascade, box model, Flexbox, and Grid layout)](examples/2026-12-19-14-35-shared-css-cascade-box-model-flexbox-and-grid-layout-77b1e5be/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
@@ -53,6 +38,7 @@ lesson-concept folder.
 - [2026-12-17 14:10 — Play Framework Basics (Conceptual Introduction) (Roadmap - Java)](roadmap-lessons/2026-12-17-14-10/java-play-framework-basics-conceptual-introduction/README.md)
 - [2026-12-18 00:43 — File Operations (Conceptual Simulation) (Roadmap - Java)](roadmap-lessons/2026-12-18-00-43/java-file-operations-conceptual-simulation/README.md)
 - [2026-12-18 10:29 — Matrix Multiplication with the `@` Operator (Roadmap - Python)](roadmap-lessons/2026-12-18-10-29/python-matrix-multiplication-with-the-operator/README.md)
+- [2026-12-21 14:48 — Java JDBC Basics: Simulating a Simple Query Builder (Roadmap - Java)](roadmap-lessons/2026-12-21-14-48/java-java-jdbc-basics-simulating-a-simple-query-builder/README.md)
 ## AI and other examples
 
 - [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)
@@ -68,6 +54,21 @@ lesson-concept folder.
 - [2026-12-12 22:49 — MCP Tool Catalog Validation (L4 - Retrieval and agent patterns)](examples/2026-12-12-22-49/mcp-tool-catalog-validation/README.md)
 - [2026-12-13 22:05 — Multi‑Source MCP Client Demo (L4 - Retrieval and agent patterns)](examples/2026-12-13-22-05/multi-source-mcp-client-demo/README.md)
 - [2026-12-17 14:20 — Function Dispatch Example (L1 - Foundational programming concepts)](examples/2026-12-17-14-20/function-dispatch-example/README.md)
+## UI lessons
+
+- [2026-12-16 — Ivy‑style Rendering Demo (Angular: Ivy rendering and incremental DOM)](examples/2026-12-16-21-00-angular-ivy-rendering-and-incremental-dom-66937592/README.md)
+
+- [2026-12-17 — Default vs OnPush Change Detection Demo (Angular: Default and OnPush change detection)](examples/2026-12-17-06-02-angular-default-and-onpush-change-detection-34b1b585/README.md)
+- [2026-12-17 — Zone‑less async rendering example (Angular: Zone.js and async change detection)](examples/2026-12-17-06-05-angular-zone-js-and-async-change-detection-bf0f28ec/README.md)
+- [2026-12-17 — Signals-based Reactivity Lesson (Angular: Signals-based reactivity)](examples/2026-12-17-06-08-angular-signals-based-reactivity-b6cfb9b9/README.md)
+- [2026-12-17 — ES6 & TypeScript Type‑Safe UI Contracts (Shared: ES6 and TypeScript type-safe UI contracts)](examples/2026-12-17-06-24-shared-es6-and-typescript-type-safe-ui-contracts-a147a77e/README.md)
+- [2026-12-18 — TypeScript Decorators and Metadata Boundaries (Shared: TypeScript decorators and metadata boundaries)](examples/2026-12-18-09-07-shared-typescript-decorators-and-metadata-boundaries-dec78951/README.md)
+- [2026-12-18 — Angular Module Federation – Conceptual TypeScript Lesson (Angular: Angular micro-frontends with Module Federation)](examples/2026-12-18-09-09-angular-angular-micro-frontends-with-module-federation-a750b342/README.md)
+- [2026-12-18 — Angular Native Federation Boundaries Lesson (Angular: Angular Native Federation boundaries)](examples/2026-12-18-09-13-angular-angular-native-federation-boundaries-768cc72c/README.md)
+- [2026-12-18 — React Module Federation – In‑Memory Lesson (React: React micro-frontends with Module Federation)](examples/2026-12-18-09-23-react-react-micro-frontends-with-module-federation-944428dd/README.md)
+- [2026-12-18 — In‑memory JavaScript Runtime Model for UI Developers (Shared: JavaScript values, functions, modules, and asynchronous control flow)](examples/2026-12-18-10-27-shared-javascript-values-functions-modules-and-asynchronous-control-fl-b355301d/README.md)
+- [2026-12-18 — Semantic Form Builder Lesson (Shared: HTML semantics, forms, and accessible document structure)](examples/2026-12-18-14-58-shared-html-semantics-forms-and-accessible-document-structure-87c371c8/README.md)
+- [2026-12-19 — CSS Layout Fundamentals in TypeScript (Shared: CSS cascade, box model, Flexbox, and Grid layout)](examples/2026-12-19-14-35-shared-css-cascade-box-model-flexbox-and-grid-layout-77b1e5be/README.md)
 ## Folder structure
 
 ```text
