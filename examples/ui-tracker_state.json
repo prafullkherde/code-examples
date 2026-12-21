@@ -12,7 +12,8 @@
     "react/module-federation",
     "shared/javascript-language",
     "shared/html-semantics",
-    "shared/css-layout"
+    "shared/css-layout",
+    "shared/browser-platform"
   ],
-  "last_successful_run": "2026-12-19T14:35:24.418579+05:30"
+  "last_successful_run": "2026-12-21T15:56:49.591322+05:30"
 }
