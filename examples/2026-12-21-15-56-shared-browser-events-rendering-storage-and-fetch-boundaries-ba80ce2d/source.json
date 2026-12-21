@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Shared",
+  "lesson_title": "Browser Platform Boundary Lesson",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T15:56:49.591322+05:30",
+  "topic": {
+    "id": "shared/browser-platform",
+    "framework": "Shared",
+    "area": "Web foundations",
+    "title": "Browser events, rendering, storage, and fetch boundaries",
+    "sources": [
+      "https://developer.mozilla.org/en-US/docs/Web/API/EventTarget",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+      "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API"
+    ],
+    "outcome": "Separate browser-provided capabilities from framework code and define safe, testable platform boundaries."
+  },
+  "topic_title": "Browser events, rendering, storage, and fetch boundaries",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-21-15-56/shared-browser-platform-boundary-lesson"
+}

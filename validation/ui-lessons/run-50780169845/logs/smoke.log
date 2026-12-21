@@ -1,0 +1,6 @@
+
+> start
+> tsx src/index.ts
+
+Counter: 0
+Counter: 1
