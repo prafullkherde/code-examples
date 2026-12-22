@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Shared",
+  "lesson_title": "Web Accessibility Contract in TypeScript",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:33:47.475279+05:30",
+  "topic": {
+    "id": "shared/web-accessibility",
+    "framework": "Shared",
+    "area": "Web standards",
+    "title": "Web accessibility and WCAG-informed UI contracts",
+    "sources": [
+      "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "https://developer.mozilla.org/en-US/docs/Web/Accessibility"
+    ],
+    "outcome": "Turn keyboard, name, role, state, contrast, and focus requirements into observable UI behavior."
+  },
+  "topic_title": "Web accessibility and WCAG-informed UI contracts",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-22-15-33/shared-web-accessibility-contract-in-typescript"
+}
