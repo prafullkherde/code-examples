@@ -1,0 +1,10 @@
+
+> start
+> tsx src/index.ts
+
+{
+  role: 'button',
+  ariaLabel: 'Submit',
+  tabIndex: -1,
+  ariaDisabled: true
+}

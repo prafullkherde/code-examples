@@ -1,0 +1,14 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+PASS tests/index.test.ts
+  ✓ disabled button produces ariaDisabled and tabIndex -1 (2 ms)
+  ✓ enabled button has no ariaDisabled and tabIndex 0
+  ✓ custom role is respected
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        1.979 s
+Ran all test suites.
