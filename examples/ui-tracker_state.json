@@ -14,7 +14,8 @@
     "shared/html-semantics",
     "shared/css-layout",
     "shared/browser-platform",
-    "shared/web-accessibility"
+    "shared/web-accessibility",
+    "shared/web-performance"
   ],
-  "last_successful_run": "2026-12-22T15:33:47.475279+05:30"
+  "last_successful_run": "2026-12-23T15:22:39.966580+05:30"
 }

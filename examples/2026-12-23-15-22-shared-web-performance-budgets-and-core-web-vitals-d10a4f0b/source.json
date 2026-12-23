@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Shared",
+  "lesson_title": "Web Performance Budgets \u2013 A TypeScript Conceptual Model",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:22:39.966580+05:30",
+  "topic": {
+    "id": "shared/web-performance",
+    "framework": "Shared",
+    "area": "Web standards",
+    "title": "Web performance budgets and Core Web Vitals",
+    "sources": [
+      "https://web.dev/articles/vitals",
+      "https://developer.mozilla.org/en-US/docs/Web/Performance"
+    ],
+    "outcome": "Relate loading, responsiveness, and layout stability to measurable budgets and implementation choices."
+  },
+  "topic_title": "Web performance budgets and Core Web Vitals",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-23-15-22/shared-web-performance-budgets-a-typescript-conceptual-model"
+}

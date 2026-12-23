@@ -1,0 +1,19 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+  console.log
+    Budget passed: true
+
+      at Object.<anonymous> (src/index.ts:53:9)
+
+PASS tests/index.test.ts
+  BudgetTracker deterministic tests
+    ✓ passes when total usage is within caps (3 ms)
+    ✓ fails when an asset exceeds the transfer size cap (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        3.23 s
+Ran all test suites.
