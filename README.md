@@ -41,6 +41,7 @@ lesson-concept folder.
 - [2026-12-21 14:48 — Java JDBC Basics: Simulating a Simple Query Builder (Roadmap - Java)](roadmap-lessons/2026-12-21-14-48/java-java-jdbc-basics-simulating-a-simple-query-builder/README.md)
 - [2026-12-22 14:47 — Array vs ArrayList (Roadmap - Java)](roadmap-lessons/2026-12-22-14-47/java-array-vs-arraylist/README.md)
 - [2026-12-23 01:59 — Volatile Keyword in Java (Roadmap - Java)](roadmap-lessons/2026-12-23-01-59/java-volatile-keyword-in-java/README.md)
+- [2026-12-23 14:26 — Testing in Python: A Beginner's Hands‑On Lesson (Roadmap - Python)](roadmap-lessons/2026-12-23-14-26/python-testing-in-python-a-beginner-s-hands-on-lesson/README.md)
 ## AI and other examples
 
 - [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)
