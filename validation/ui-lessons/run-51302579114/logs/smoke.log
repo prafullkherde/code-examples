@@ -1,0 +1,5 @@
+
+> start
+> tsx src/index.ts
+
+Budget passed: true
