@@ -1,0 +1,25 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+FAIL tests/index.test.ts
+  ● Test suite failed to run
+
+    [96msrc/index.ts[0m:[93m16[0m:[93m25[0m - [91merror[0m[90m TS2322: [0mType '(string | VNode)[]' is not assignable to type 'string[] | VNode[] | undefined'.
+      Type '(string | VNode)[]' is not assignable to type 'string[]'.
+        Type 'string | VNode' is not assignable to type 'string'.
+          Type 'VNode' is not assignable to type 'string'.
+
+    [7m16[0m   return { type, props, children }
+    [7m  [0m [91m                        ~~~~~~~~[0m
+
+      [96msrc/index.ts[0m:[93m8[0m:[93m3[0m
+        [7m8[0m   children?: VNode[] | string[]
+        [7m [0m [96m  ~~~~~~~~[0m
+        The expected type comes from property 'children' which is declared here on type 'VNode'
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        2.662 s
+Ran all test suites.

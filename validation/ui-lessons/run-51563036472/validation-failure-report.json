@@ -1,0 +1,19 @@
+{
+  "workflow_run_id": "51563036472",
+  "commit_sha": "633c6e1361808d77f3a53b046cd8e52aebae55a1",
+  "topic_id": "angular/ssr-ssg",
+  "contract_version": null,
+  "failure_stage": "typecheck",
+  "first_failure": "src/index.ts(16,25): error TS2322: Type '(string | VNode)[]' is not assignable to type 'string[] | VNode[] | undefined'.",
+  "retry_result": "not-attempted",
+  "timestamp": "2026-12-24T15:42:35.276765+05:30",
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/51563036472",
+  "outcomes": {
+    "install": "success",
+    "typecheck": "failure",
+    "contract_setup": "success",
+    "contract": "success",
+    "smoke": "success",
+    "generated_tests": "failure"
+  }
+}
