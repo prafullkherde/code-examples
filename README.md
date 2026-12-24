@@ -43,6 +43,7 @@ lesson-concept folder.
 - [2026-12-23 01:59 — Volatile Keyword in Java (Roadmap - Java)](roadmap-lessons/2026-12-23-01-59/java-volatile-keyword-in-java/README.md)
 - [2026-12-23 14:26 — Testing in Python: A Beginner's Hands‑On Lesson (Roadmap - Python)](roadmap-lessons/2026-12-23-14-26/python-testing-in-python-a-beginner-s-hands-on-lesson/README.md)
 - [2026-12-24 14:33 — Doctest: Embedded Testing in Docstrings (Roadmap - Python)](roadmap-lessons/2026-12-24-14-33/python-doctest-embedded-testing-in-docstrings/README.md)
+- [2026-12-25 01:39 — Iterator – Simple Custom Iterator Example (Roadmap - Java)](roadmap-lessons/2026-12-25-01-39/java-iterator-simple-custom-iterator-example/README.md)
 ## AI and other examples
 
 - [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)
