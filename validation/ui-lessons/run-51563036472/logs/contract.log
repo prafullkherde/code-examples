@@ -1,0 +1,12 @@
+
+> test
+> jest --runInBand --runTestsByPath tests/contract.test.ts
+
+PASS tests/contract.test.ts
+  ✓ No repository-owned contract is defined for this topic yet (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       1 passed, 1 total
+Snapshots:   0 total
+Time:        2.698 s
+Ran all test suites within paths "tests/contract.test.ts".

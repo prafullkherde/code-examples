@@ -1,0 +1,5 @@
+
+> start
+> tsx src/index.ts
+
+<div class="counter">Count: 0</div>
