@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/repo-example-impl/ui-code-impl/daily_ui_example.py", line 418, in request_groq
+    return validate_generated_files(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/repo-example-impl/ui-code-impl/daily_ui_example.py", line 288, in validate_generated_files
+    _validate_readme(files["README.md"])
+  File "/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/repo-example-impl/ui-code-impl/daily_ui_example.py", line 267, in _validate_readme
+    raise ValueError("UI README must include a diagram and Code map links")
+ValueError: UI README must include a diagram and Code map links
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/repo-example-impl/ui-code-impl/daily_ui_example.py", line 720, in <module>
+    main()
+  File "/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/repo-example-impl/ui-code-impl/daily_ui_example.py", line 712, in main
+    generate(args.output_dir, args.state, args.catalog, args.feedback_dir)
+  File "/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/repo-example-impl/ui-code-impl/daily_ui_example.py", line 515, in generate
+    files = request_groq(
+            ^^^^^^^^^^^^^
+  File "/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/repo-example-impl/ui-code-impl/daily_ui_example.py", line 449, in request_groq
+    raise RuntimeError(f"Generated UI lesson failed validation: {error}") from error
+RuntimeError: Generated UI lesson failed validation: UI README must include a diagram and Code map links
