@@ -15,7 +15,8 @@
     "shared/css-layout",
     "shared/browser-platform",
     "shared/web-accessibility",
-    "shared/web-performance"
+    "shared/web-performance",
+    "angular/ssr-ssg"
   ],
-  "last_successful_run": "2026-12-23T15:22:39.966580+05:30"
+  "last_successful_run": "2026-12-25T15:15:46.904243+05:30"
 }
