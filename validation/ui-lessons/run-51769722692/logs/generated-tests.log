@@ -1,0 +1,35 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+  console.log
+    [Server] rendered markup: <h1>Hello, Angular-Universal-Analog!</h1>
+
+      at renderOnServer (src/index.ts:19:11)
+
+  console.log
+    [Server] rendered markup: <h1>Hello, Angular-Universal-Analog!</h1>
+
+      at renderOnServer (src/index.ts:19:11)
+
+  console.log
+    [Server] rendered markup: <h1>Hello, Angular-Universal-Analog!</h1>
+
+      at renderOnServer (src/index.ts:19:11)
+
+  console.log
+    [SSG] stored static file "/index.html"
+
+      at simulateBuild (src/index.ts:40:11)
+
+PASS tests/index.test.ts
+  Angular‑Universal‑Analog rendering pipeline
+    ✓ SSR produces deterministic markup (16 ms)
+    ✓ Client hydration matches server markup (3 ms)
+    ✓ SSG stores the same markup as SSR (3 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        2.008 s
+Ran all test suites.

@@ -1,0 +1,9 @@
+
+> start
+> tsx src/index.ts
+
+[Server] rendered markup: <h1>Hello, Angular-Universal-Analog!</h1>
+[Client] hydration successful – markup matches
+[Server] rendered markup: <h1>Hello, Angular-Universal-Analog!</h1>
+[SSG] stored static file "/index.html"
+[Static files] { '/index.html': '<h1>Hello, Angular-Universal-Analog!</h1>' }

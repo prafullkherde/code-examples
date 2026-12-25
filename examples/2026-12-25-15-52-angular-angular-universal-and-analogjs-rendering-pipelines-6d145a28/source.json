@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "Angular\u2011Universal\u2011Analog: Simulating Server\u2011Side Rendering in Pure TypeScript",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:52:00.172325+05:30",
+  "topic": {
+    "id": "angular/universal-analog",
+    "framework": "Angular",
+    "area": "Architecture",
+    "title": "Angular Universal and AnalogJS rendering pipelines",
+    "sources": [
+      "https://angular.dev/guide/ssr"
+    ],
+    "outcome": "Trace request-time SSR, hydration, and build-time SSG through an Angular deployment pipeline."
+  },
+  "topic_title": "Angular Universal and AnalogJS rendering pipelines",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-25-15-52/angular-angular-universal-analog-simulating-server-side-rendering-in-p"
+}
