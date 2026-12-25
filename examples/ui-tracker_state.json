@@ -16,7 +16,8 @@
     "shared/browser-platform",
     "shared/web-accessibility",
     "shared/web-performance",
-    "angular/ssr-ssg"
+    "angular/ssr-ssg",
+    "angular/universal-analog"
   ],
-  "last_successful_run": "2026-12-25T15:15:46.904243+05:30"
+  "last_successful_run": "2026-12-25T15:52:00.172325+05:30"
 }
