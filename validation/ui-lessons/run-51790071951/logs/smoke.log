@@ -1,0 +1,10 @@
+
+> start
+> tsx src/index.ts
+
+--- SSR ---
+<!DOCTYPE html><html><head><title>Demo</title></head><body><p>Fetched data</p></body></html>
+--- SSG ---
+<!DOCTYPE html><html><head><title>Demo</title></head><body><p>Fetched data</p></body></html>
+--- CLIENT ---
+<!DOCTYPE html><html><head><title>Demo</title></head><body><p>Loading…</p></body></html>

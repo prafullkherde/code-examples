@@ -39,6 +39,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-23 — Web Performance Budgets – A TypeScript Conceptual Model (Shared: Web performance budgets and Core Web Vitals)](examples/2026-12-23-15-22-shared-web-performance-budgets-and-core-web-vitals-d10a4f0b/README.md)
 - [2026-12-25 — Angular SSR & SSG Conceptual Lesson (Angular: Angular SSR and SSG with Universal or AnalogJS)](examples/2026-12-25-15-15-angular-angular-ssr-and-ssg-with-universal-or-analogjs-c4aa753d/README.md)
 - [2026-12-25 — Angular‑Universal‑Analog: Simulating Server‑Side Rendering in Pure TypeScript (Angular: Angular Universal and AnalogJS rendering pipelines)](examples/2026-12-25-15-52-angular-angular-universal-and-analogjs-rendering-pipelines-6d145a28/README.md)
+- [2026-12-25 — React SSR and SSG Rendering Boundaries (React: React SSR and SSG rendering boundaries)](ui-lessons/react/2026-12-25-18-39/react-react-ssr-and-ssg-rendering-boundaries-7be630ae/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)

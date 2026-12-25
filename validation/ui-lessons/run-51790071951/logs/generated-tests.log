@@ -1,0 +1,14 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+PASS tests/index.test.ts
+  ✓ SSR renders fetched data (1 ms)
+  ✓ SSG renders fetched data
+  ✓ Client renders placeholder before data (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        1.535 s
+Ran all test suites.
