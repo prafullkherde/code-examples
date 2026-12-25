@@ -1,0 +1,14 @@
+{
+  "workflow_run_id": "51785043342",
+  "commit_sha": "313aed892aaf8249420a4fae170b74abab777e94",
+  "topic_id": "react/ssr-ssg",
+  "topic_title": "React SSR and SSG rendering boundaries",
+  "failure_stage": "generation",
+  "first_failure": "RuntimeError: Generated UI lesson failed validation: UI README must include a diagram and Code map links",
+  "retry_result": "attempted-up-to-3",
+  "timestamp": null,
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/51785043342",
+  "outcomes": {
+    "generation": "failure"
+  }
+}
