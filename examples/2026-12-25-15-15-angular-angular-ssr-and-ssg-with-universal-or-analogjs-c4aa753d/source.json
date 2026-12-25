@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "Angular SSR & SSG Conceptual Lesson",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:15:46.904243+05:30",
+  "topic": {
+    "id": "angular/ssr-ssg",
+    "framework": "Angular",
+    "area": "Architecture",
+    "title": "Angular SSR and SSG with Universal or AnalogJS",
+    "sources": [
+      "https://angular.dev/guide/ssr"
+    ],
+    "outcome": "Separate server rendering, hydration, and static generation concerns in an Angular route."
+  },
+  "topic_title": "Angular SSR and SSG with Universal or AnalogJS",
+  "collection": "ui-lessons",
+  "directory": "examples/2026-12-25-15-15/angular-angular-ssr-ssg-conceptual-lesson"
+}
