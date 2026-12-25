@@ -1,0 +1,16 @@
+{
+  "language": "Java",
+  "lesson_title": "Bazel Basics for Java Projects",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:29:16.344233+05:30",
+  "collection": "roadmap-lessons",
+  "directory": "roadmap-lessons/2026-12-25-15-29/java-bazel-basics-for-java-projects",
+  "learning_level": "Roadmap - Java",
+  "topic": {
+    "id": "roadmaps/java/content/bazel@6FMj9tMAQPii_1kLtHJLk.md",
+    "title": "Bazel",
+    "url": "https://raw.githubusercontent.com/nilbuild/developer-roadmap/master/roadmaps/java/content/bazel@6FMj9tMAQPii_1kLtHJLk.md"
+  },
+  "topic_title": "Bazel",
+  "project": null
+}
