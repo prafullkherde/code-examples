@@ -4,9 +4,17 @@
 
 Small, well-documented, tested code examples built from daily code
 discoveries. Each example has a focused implementation with a matching
-learning README, runnable source, tests, and source metadata. Examples are
-grouped by India Standard Time (IST) date and minute, with a readable
-lesson-concept folder.
+learning README, runnable source, tests, and source metadata.
+
+New lessons use explicit tracks:
+
+- [`ui-lessons/`](ui-lessons/README.md) — Angular, React, Next.js, and shared UI.
+- [`ai-lessons/`](ai-lessons/README.md) — AI application and operations patterns.
+- [`architecture-lessons/`](architecture-lessons/README.md) — system and solution architecture.
+- [`roadmap-lessons/`](roadmap-lessons/) — Java and Python syllabus lessons.
+
+Legacy dated lessons remain in their original locations during the migration
+phase. New publishing must use the canonical track directories.
 
 
 
@@ -83,10 +91,26 @@ lesson-concept folder.
 ## Folder structure
 
 ```text
-examples/
+ui-lessons/
+├── angular/
+├── react/
+├── nextjs/
+└── shared/
+
+ai-lessons/
 └── YYYY-MM-DD-HH-MM/
     └── <lesson-concept>/
         ├── README.md
+        ├── case-study.md
+        ├── source.json
+        ├── implementation source or package.json
+        └── tests
+
+architecture-lessons/
+└── YYYY-MM-DD-HH-MM/
+    └── <lesson-concept>/
+        ├── README.md
+        ├── case-study.md
         ├── source.json
         ├── implementation source or package.json
         └── tests or src/
