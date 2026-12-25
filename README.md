@@ -12,6 +12,7 @@ New lessons use explicit tracks:
 - [`ai-lessons/`](ai-lessons/README.md) — AI application and operations patterns.
 - [`architecture-lessons/`](architecture-lessons/README.md) — system and solution architecture.
 - [`roadmap-lessons/`](roadmap-lessons/) — Java and Python syllabus lessons.
+- [`platform-lessons/`](platform-lessons/README.md) — Docker and Kubernetes concepts and capstones.
 
 Legacy dated lessons remain in their original locations during the migration
 phase. New publishing must use the canonical track directories.
