@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "architecture-lessons",
+  "topic_id": "architecture/system-context",
+  "topic_title": "System context and C4 boundaries",
+  "status": "runnable",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T16:24:21.324816+05:30",
+  "directory": "architecture-lessons/2026-12-26-16-24/architecture-system-context",
+  "lesson_title": "System context and C4 boundaries",
+  "learning_level": "Architecture-Lessons - conceptual"
+}
