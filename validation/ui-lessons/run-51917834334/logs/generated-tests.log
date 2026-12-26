@@ -1,0 +1,25 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+FAIL tests/index.test.ts
+  ● Test suite failed to run
+
+    [96mtests/index.test.ts[0m:[93m2[0m:[93m22[0m - [91merror[0m[90m TS2307: [0mCannot find module 'rxjs/operators' or its corresponding type declarations.
+
+    [7m2[0m import { take } from 'rxjs/operators';
+    [7m [0m [91m                     ~~~~~~~~~~~~~~~~[0m
+    [96mtests/index.test.ts[0m:[93m9[0m:[93m13[0m - [91merror[0m[90m TS7006: [0mParameter 'v' implicitly has an 'any' type.
+
+    [7m9[0m       next: v => received.push(v),
+    [7m [0m [91m            ~[0m
+    [96mtests/index.test.ts[0m:[93m23[0m:[93m47[0m - [91merror[0m[90m TS7006: [0mParameter 'v' implicitly has an 'any' type.
+
+    [7m23[0m     const sub = store.selectCount().subscribe(v => values.push(v));
+    [7m  [0m [91m                                              ~[0m
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        2.248 s
+Ran all test suites.
