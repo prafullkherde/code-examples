@@ -1,0 +1,6 @@
+
+> start
+> tsx src/index.ts
+
+Global counter: 1
+Component counter: 1

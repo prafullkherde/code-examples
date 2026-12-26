@@ -41,6 +41,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-25 — Angular‑Universal‑Analog: Simulating Server‑Side Rendering in Pure TypeScript (Angular: Angular Universal and AnalogJS rendering pipelines)](examples/2026-12-25-15-52-angular-angular-universal-and-analogjs-rendering-pipelines-6d145a28/README.md)
 - [2026-12-25 — React SSR and SSG Rendering Boundaries (React: React SSR and SSG rendering boundaries)](ui-lessons/react/2026-12-25-18-39/react-react-ssr-and-ssg-rendering-boundaries-7be630ae/README.md)
 - [2026-12-26 — RxJS Streams and Reactive State (Angular: RxJS streams and reactive state)](ui-lessons/angular/2026-12-26-13-41/angular-rxjs-streams-and-reactive-state-bfca54c5/README.md)
+- [2026-12-26 — NgRx Component Store vs Global Store (Angular: NgRx and Component Store patterns)](ui-lessons/angular/2026-12-26-15-24/angular-ngrx-and-component-store-patterns-fe575b87/README.md)
 ## AI lessons
 
 - [2026-12-26 13:44 — AI-assisted engineering across the SDLC (Ai-Lessons - conceptual)](ai-lessons/2026-12-26-13-44/ai-ai-assisted-engineering/README.md)

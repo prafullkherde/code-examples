@@ -1,0 +1,22 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+  console.log
+    Global counter: 1
+
+      at demo (src/index.ts:51:11)
+
+  console.log
+    Component counter: 1
+
+      at demo (src/index.ts:52:11)
+
+PASS tests/index.test.ts
+  ✓ both stores increment once (13 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       1 passed, 1 total
+Snapshots:   0 total
+Time:        1.642 s
+Ran all test suites.
