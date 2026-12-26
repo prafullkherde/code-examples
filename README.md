@@ -48,6 +48,7 @@ phase. New publishing must use the canonical track directories.
 ## Architecture lessons
 
 - [2026-12-26 13:45 — System context and C4 boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-26-13-45/architecture-system-context/README.md)
+- [2026-12-26 16:24 — System context and C4 boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-26-16-24/architecture-system-context/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
