@@ -18,7 +18,8 @@
     "shared/web-performance",
     "angular/ssr-ssg",
     "angular/universal-analog",
-    "react/ssr-ssg"
+    "react/ssr-ssg",
+    "angular/rxjs-state"
   ],
-  "last_successful_run": "2026-12-25T18:39:41.334470+05:30"
+  "last_successful_run": "2026-12-26T13:41:49.472201+05:30"
 }
