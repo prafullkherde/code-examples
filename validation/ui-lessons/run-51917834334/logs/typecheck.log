@@ -1,0 +1,11 @@
+
+> typecheck
+> tsc --noEmit
+
+src/index.ts(1,54): error TS2307: Cannot find module 'rxjs' or its corresponding type declarations.
+src/index.ts(2,54): error TS2307: Cannot find module 'rxjs/operators' or its corresponding type declarations.
+src/index.ts(26,11): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/index.ts(43,45): error TS7006: Parameter 'value' implicitly has an 'any' type.
+tests/index.test.ts(2,22): error TS2307: Cannot find module 'rxjs/operators' or its corresponding type declarations.
+tests/index.test.ts(9,13): error TS7006: Parameter 'v' implicitly has an 'any' type.
+tests/index.test.ts(23,47): error TS7006: Parameter 'v' implicitly has an 'any' type.

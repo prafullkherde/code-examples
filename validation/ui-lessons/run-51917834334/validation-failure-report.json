@@ -1,0 +1,19 @@
+{
+  "workflow_run_id": "51917834334",
+  "commit_sha": "e78591f0f59df60a875a1bbb7daa2a6af03106fd",
+  "topic_id": "angular/rxjs-state",
+  "contract_version": null,
+  "failure_stage": "typecheck",
+  "first_failure": "src/index.ts(1,54): error TS2307: Cannot find module 'rxjs' or its corresponding type declarations.",
+  "retry_result": "not-attempted",
+  "timestamp": "2026-12-26T13:20:41.461731+05:30",
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/51917834334",
+  "outcomes": {
+    "install": "success",
+    "typecheck": "failure",
+    "contract_setup": "success",
+    "contract": "success",
+    "smoke": "failure",
+    "generated_tests": "failure"
+  }
+}

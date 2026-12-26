@@ -1,0 +1,28 @@
+
+> start
+> tsx src/index.ts
+
+node:internal/modules/cjs/loader:1430
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'rxjs'
+Require stack:
+- /home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/src/index.ts
+    at node:internal/modules/cjs/loader:1430:15
+    at nextResolveSimple (/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/node_modules/tsx/dist/register-BXA4IaYH.cjs:4:1002)
+    at /home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/node_modules/tsx/dist/register-BXA4IaYH.cjs:3:2622
+    at /home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/node_modules/tsx/dist/register-BXA4IaYH.cjs:3:1538
+    at resolveTsPaths (/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/node_modules/tsx/dist/register-BXA4IaYH.cjs:4:760)
+    at /home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/node_modules/tsx/dist/register-BXA4IaYH.cjs:4:1100
+    at m._resolveFilename (file:///home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/node_modules/tsx/dist/register-DRJeZPTf.mjs:1:789)
+    at require (node:internal/modules/esm/translators:142:30)
+    at <anonymous> (/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/src/index.ts:1:54)
+    at Object.<anonymous> (/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/src/index.ts:53:1) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/src/index.ts'
+  ]
+}
+
+Node.js v22.24.0
