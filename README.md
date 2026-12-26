@@ -44,6 +44,9 @@ phase. New publishing must use the canonical track directories.
 ## AI lessons
 
 - [2026-12-26 13:44 — AI-assisted engineering across the SDLC (Ai-Lessons - conceptual)](ai-lessons/2026-12-26-13-44/ai-ai-assisted-engineering/README.md)
+## Architecture lessons
+
+- [2026-12-26 13:45 — System context and C4 boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-26-13-45/architecture-system-context/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
