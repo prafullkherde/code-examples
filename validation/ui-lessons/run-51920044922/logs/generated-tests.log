@@ -1,0 +1,14 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+PASS tests/index.test.ts
+  StateStore reactive state
+    ✓ initial state is emitted (3 ms)
+    ✓ distinctUntilChanged prevents duplicate emissions (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        1.695 s
+Ran all test suites.
