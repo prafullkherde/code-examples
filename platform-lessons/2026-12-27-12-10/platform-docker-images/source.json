@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "platform-lessons",
+  "topic_id": "platform/docker-images",
+  "topic_title": "Docker images, layers, and reproducible builds",
+  "status": "conceptual",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:10:59.250568+05:30",
+  "directory": "platform-lessons/2026-12-27-12-10/platform-docker-images",
+  "lesson_title": "Docker images, layers, and reproducible builds",
+  "learning_level": "Platform-Lessons - conceptual"
+}
