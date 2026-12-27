@@ -42,6 +42,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-25 — React SSR and SSG Rendering Boundaries (React: React SSR and SSG rendering boundaries)](ui-lessons/react/2026-12-25-18-39/react-react-ssr-and-ssg-rendering-boundaries-7be630ae/README.md)
 - [2026-12-26 — RxJS Streams and Reactive State (Angular: RxJS streams and reactive state)](ui-lessons/angular/2026-12-26-13-41/angular-rxjs-streams-and-reactive-state-bfca54c5/README.md)
 - [2026-12-26 — NgRx Component Store vs Global Store (Angular: NgRx and Component Store patterns)](ui-lessons/angular/2026-12-26-15-24/angular-ngrx-and-component-store-patterns-fe575b87/README.md)
+- [2026-12-27 — NGXS‑style State Management Lesson (Angular: NGXS state and action patterns)](ui-lessons/angular/2026-12-27-12-14/angular-ngxs-state-and-action-patterns-3d31be87/README.md)
 ## AI lessons
 
 - [2026-12-26 13:44 — AI-assisted engineering across the SDLC (Ai-Lessons - conceptual)](ai-lessons/2026-12-26-13-44/ai-ai-assisted-engineering/README.md)
@@ -51,9 +52,6 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-26 13:45 — System context and C4 boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-26-13-45/architecture-system-context/README.md)
 - [2026-12-26 16:24 — System context and C4 boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-26-16-24/architecture-system-context/README.md)
 - [2026-12-27 07:35 — Bounded contexts and ownership (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-27-07-35/architecture-bounded-contexts/README.md)
-## Platform lessons
-
-- [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
@@ -106,6 +104,9 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-12 22:49 — MCP Tool Catalog Validation (L4 - Retrieval and agent patterns)](examples/2026-12-12-22-49/mcp-tool-catalog-validation/README.md)
 - [2026-12-13 22:05 — Multi‑Source MCP Client Demo (L4 - Retrieval and agent patterns)](examples/2026-12-13-22-05/multi-source-mcp-client-demo/README.md)
 - [2026-12-17 14:20 — Function Dispatch Example (L1 - Foundational programming concepts)](examples/2026-12-17-14-20/function-dispatch-example/README.md)
+## Platform lessons
+
+- [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
 ## Folder structure
 
 ```text

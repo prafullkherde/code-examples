@@ -1,0 +1,35 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+  console.log
+    Initial: 0
+
+      at Object.<anonymous> (src/index.ts:52:9)
+
+  console.log
+    After increment: 1
+
+      at Object.<anonymous> (src/index.ts:54:9)
+
+  console.log
+    After increment: 3
+
+      at Object.<anonymous> (src/index.ts:56:9)
+
+  console.log
+    After reset: 0
+
+      at Object.<anonymous> (src/index.ts:58:9)
+
+PASS tests/index.test.ts
+  SimpleStore NGXS‑style demo
+    ✓ initial state is zero (2 ms)
+    ✓ increment action updates count (1 ms)
+    ✓ reset action returns to zero
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        1.428 s
+Ran all test suites.
