@@ -20,7 +20,8 @@
     "angular/universal-analog",
     "react/ssr-ssg",
     "angular/rxjs-state",
-    "angular/ngrx-component-store"
+    "angular/ngrx-component-store",
+    "angular/ngxs"
   ],
-  "last_successful_run": "2026-12-26T15:24:37.365712+05:30"
+  "last_successful_run": "2026-12-27T12:14:13.344856+05:30"
 }

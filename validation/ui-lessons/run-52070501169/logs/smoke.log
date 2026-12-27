@@ -1,0 +1,8 @@
+
+> start
+> tsx src/index.ts
+
+Initial: 0
+After increment: 1
+After increment: 3
+After reset: 0
