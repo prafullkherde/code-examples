@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "NGXS\u2011style State Management Lesson",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:14:13.344856+05:30",
+  "topic": {
+    "id": "angular/ngxs",
+    "framework": "Angular",
+    "area": "State management",
+    "title": "NGXS state and action patterns",
+    "sources": [
+      "https://www.ngxs.io/"
+    ],
+    "outcome": "Compare NGXS state transitions with RxJS and Component Store ownership boundaries."
+  },
+  "topic_title": "NGXS state and action patterns",
+  "collection": "ui-lessons",
+  "directory": "ui-lessons/angular/2026-12-27-12-14/angular-ngxs-style-state-management-lesson",
+  "track": "angular",
+  "status": "conceptual",
+  "case_study": "case-study.md"
+}

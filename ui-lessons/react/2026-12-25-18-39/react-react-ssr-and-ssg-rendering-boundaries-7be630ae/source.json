@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "React",
+  "lesson_title": "React SSR and SSG Rendering Boundaries",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T18:39:41.334470+05:30",
+  "topic": {
+    "id": "react/ssr-ssg",
+    "framework": "React",
+    "area": "Architecture",
+    "title": "React SSR and SSG rendering boundaries",
+    "sources": [
+      "https://react.dev/reference/react-dom/server"
+    ],
+    "outcome": "Compare server-rendered, statically generated, and client-only React output."
+  },
+  "topic_title": "React SSR and SSG rendering boundaries",
+  "collection": "ui-lessons",
+  "directory": "ui-lessons/react/2026-12-25-18-39/react-react-ssr-and-ssg-rendering-boundaries",
+  "track": "react",
+  "status": "conceptual",
+  "case_study": "case-study.md"
+}

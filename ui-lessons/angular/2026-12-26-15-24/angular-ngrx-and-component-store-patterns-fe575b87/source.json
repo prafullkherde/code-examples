@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "NgRx Component Store vs Global Store",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T15:24:37.365712+05:30",
+  "topic": {
+    "id": "angular/ngrx-component-store",
+    "framework": "Angular",
+    "area": "State management",
+    "title": "NgRx and Component Store patterns",
+    "sources": [
+      "https://ngrx.io/guide/component-store"
+    ],
+    "outcome": "Choose between event-driven global state and focused local Component Store state."
+  },
+  "topic_title": "NgRx and Component Store patterns",
+  "collection": "ui-lessons",
+  "directory": "ui-lessons/angular/2026-12-26-15-24/angular-ngrx-component-store-vs-global-store",
+  "track": "angular",
+  "status": "conceptual",
+  "case_study": "case-study.md"
+}
