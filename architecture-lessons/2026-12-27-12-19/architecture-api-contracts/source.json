@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "architecture-lessons",
+  "topic_id": "architecture/api-contracts",
+  "topic_title": "API contracts and compatibility",
+  "status": "runnable",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:19:28.084163+05:30",
+  "directory": "architecture-lessons/2026-12-27-12-19/architecture-api-contracts",
+  "lesson_title": "API contracts and compatibility",
+  "learning_level": "Architecture-Lessons - conceptual"
+}

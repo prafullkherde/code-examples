@@ -52,6 +52,10 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-26 13:45 — System context and C4 boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-26-13-45/architecture-system-context/README.md)
 - [2026-12-26 16:24 — System context and C4 boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-26-16-24/architecture-system-context/README.md)
 - [2026-12-27 07:35 — Bounded contexts and ownership (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-27-07-35/architecture-bounded-contexts/README.md)
+- [2026-12-27 12:19 — API contracts and compatibility (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-27-12-19/architecture-api-contracts/README.md)
+## Platform lessons
+
+- [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
@@ -104,9 +108,6 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-12 22:49 — MCP Tool Catalog Validation (L4 - Retrieval and agent patterns)](examples/2026-12-12-22-49/mcp-tool-catalog-validation/README.md)
 - [2026-12-13 22:05 — Multi‑Source MCP Client Demo (L4 - Retrieval and agent patterns)](examples/2026-12-13-22-05/multi-source-mcp-client-demo/README.md)
 - [2026-12-17 14:20 — Function Dispatch Example (L1 - Foundational programming concepts)](examples/2026-12-17-14-20/function-dispatch-example/README.md)
-## Platform lessons
-
-- [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
 ## Folder structure
 
 ```text
