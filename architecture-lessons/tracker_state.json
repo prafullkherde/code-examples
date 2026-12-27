@@ -1,7 +1,8 @@
 {
   "schema_version": 1,
   "used_topics": [
-    "architecture/system-context"
+    "architecture/system-context",
+    "architecture/bounded-contexts"
   ],
-  "last_successful_run": "2026-12-26T16:24:21.324816+05:30"
+  "last_successful_run": "2026-12-27T07:35:57.282807+05:30"
 }
