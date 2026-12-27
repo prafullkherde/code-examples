@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "ai-lessons",
+  "topic_id": "ai/prompt-and-context-engineering",
+  "topic_title": "Prompt and context engineering",
+  "status": "runnable",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:13:04.447032+05:30",
+  "directory": "ai-lessons/2026-12-27-12-13/ai-prompt-and-context-engineering",
+  "lesson_title": "Prompt and context engineering",
+  "learning_level": "Ai-Lessons - conceptual"
+}
