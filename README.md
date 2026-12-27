@@ -53,6 +53,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-26 16:24 — System context and C4 boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-26-16-24/architecture-system-context/README.md)
 - [2026-12-27 07:35 — Bounded contexts and ownership (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-27-07-35/architecture-bounded-contexts/README.md)
 - [2026-12-27 12:19 — API contracts and compatibility (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-27-12-19/architecture-api-contracts/README.md)
+- [2026-12-27 16:33 — Architecture decision records (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-27-16-33/architecture-adrs/README.md)
 ## Platform lessons
 
 - [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)

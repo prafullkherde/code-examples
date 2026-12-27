@@ -3,7 +3,8 @@
   "used_topics": [
     "architecture/system-context",
     "architecture/bounded-contexts",
-    "architecture/api-contracts"
+    "architecture/api-contracts",
+    "architecture/adrs"
   ],
-  "last_successful_run": "2026-12-27T12:19:28.084163+05:30"
+  "last_successful_run": "2026-12-27T16:33:28.352061+05:30"
 }
