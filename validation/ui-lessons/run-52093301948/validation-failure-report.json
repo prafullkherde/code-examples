@@ -1,0 +1,19 @@
+{
+  "workflow_run_id": "52093301948",
+  "commit_sha": "657617813175255a271896e76558164bb382f49f",
+  "topic_id": "react/reactivity",
+  "contract_version": null,
+  "failure_stage": "typecheck",
+  "first_failure": "tests/index.test.ts(16,23): error TS2304: Cannot find name 'render'.",
+  "retry_result": "not-attempted",
+  "timestamp": "2026-12-27T15:44:07.377111+05:30",
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/52093301948",
+  "outcomes": {
+    "install": "success",
+    "typecheck": "failure",
+    "contract_setup": "success",
+    "contract": "success",
+    "smoke": "success",
+    "generated_tests": "failure"
+  }
+}

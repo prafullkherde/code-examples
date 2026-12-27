@@ -1,0 +1,7 @@
+
+> typecheck
+> tsc --noEmit
+
+tests/index.test.ts(16,23): error TS2304: Cannot find name 'render'.
+tests/index.test.ts(24,23): error TS2304: Cannot find name 'render'.
+tests/index.test.ts(31,5): error TS2578: Unused '@ts-expect-error' directive.

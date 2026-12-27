@@ -1,0 +1,25 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+FAIL tests/index.test.ts
+  ● Test suite failed to run
+
+    [96mtests/index.test.ts[0m:[93m16[0m:[93m23[0m - [91merror[0m[90m TS2304: [0mCannot find name 'render'.
+
+    [7m16[0m     const newOutput = render({ name: '0' }, comp.getHook(), store.getState());
+    [7m  [0m [91m                      ~~~~~~[0m
+    [96mtests/index.test.ts[0m:[93m24[0m:[93m23[0m - [91merror[0m[90m TS2304: [0mCannot find name 'render'.
+
+    [7m24[0m     const newOutput = render({ name: '0' }, comp.getHook(), store.getState());
+    [7m  [0m [91m                      ~~~~~~[0m
+    [96mtests/index.test.ts[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m TS2578: [0mUnused '@ts-expect-error' directive.
+
+    [7m31[0m     // @ts-expect-error – state should be readonly
+    [7m  [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        1.845 s
+Ran all test suites.
