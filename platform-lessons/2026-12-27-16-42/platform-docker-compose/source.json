@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "platform-lessons",
+  "topic_id": "platform/docker-compose",
+  "topic_title": "Docker Compose service and network boundaries",
+  "status": "conceptual",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T16:42:38.712678+05:30",
+  "directory": "platform-lessons/2026-12-27-16-42/platform-docker-compose",
+  "lesson_title": "Docker Compose service and network boundaries",
+  "learning_level": "Platform-Lessons - conceptual"
+}
