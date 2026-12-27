@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "architecture-lessons",
+  "topic_id": "architecture/bounded-contexts",
+  "topic_title": "Bounded contexts and ownership",
+  "status": "runnable",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T07:35:57.282807+05:30",
+  "directory": "architecture-lessons/2026-12-27-07-35/architecture-bounded-contexts",
+  "lesson_title": "Bounded contexts and ownership",
+  "learning_level": "Architecture-Lessons - conceptual"
+}
