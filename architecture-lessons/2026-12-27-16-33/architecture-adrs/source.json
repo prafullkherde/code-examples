@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "architecture-lessons",
+  "topic_id": "architecture/adrs",
+  "topic_title": "Architecture decision records",
+  "status": "runnable",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T16:33:28.352061+05:30",
+  "directory": "architecture-lessons/2026-12-27-16-33/architecture-adrs",
+  "lesson_title": "Architecture decision records",
+  "learning_level": "Architecture-Lessons - conceptual"
+}
