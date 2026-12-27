@@ -57,6 +57,7 @@ phase. New publishing must use the canonical track directories.
 ## Platform lessons
 
 - [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
+- [2026-12-27 16:42 — Docker Compose service and network boundaries (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-16-42/platform-docker-compose/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)

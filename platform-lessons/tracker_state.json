@@ -1,7 +1,8 @@
 {
   "schema_version": 1,
   "used_topics": [
-    "platform/docker-images"
+    "platform/docker-images",
+    "platform/docker-compose"
   ],
-  "last_successful_run": "2026-12-27T12:10:59.250568+05:30"
+  "last_successful_run": "2026-12-27T16:42:38.712678+05:30"
 }
