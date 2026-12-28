@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "platform-lessons",
+  "topic_id": "platform/container-security",
+  "topic_title": "Container security, secrets, and least privilege",
+  "status": "conceptual",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:44:52.791167+05:30",
+  "directory": "platform-lessons/2026-12-28-18-44/platform-container-security",
+  "lesson_title": "Container security, secrets, and least privilege",
+  "learning_level": "Platform-Lessons - conceptual"
+}
