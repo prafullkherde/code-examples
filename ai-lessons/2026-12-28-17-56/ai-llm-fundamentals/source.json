@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "ai-lessons",
+  "topic_id": "ai/llm-fundamentals",
+  "topic_title": "LLM fundamentals",
+  "status": "runnable",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T17:56:38.781062+05:30",
+  "directory": "ai-lessons/2026-12-28-17-56/ai-llm-fundamentals",
+  "lesson_title": "LLM fundamentals",
+  "learning_level": "Ai-Lessons - conceptual"
+}
