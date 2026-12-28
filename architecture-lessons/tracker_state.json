@@ -4,7 +4,8 @@
     "architecture/system-context",
     "architecture/bounded-contexts",
     "architecture/api-contracts",
-    "architecture/adrs"
+    "architecture/adrs",
+    "architecture/failure-modes"
   ],
-  "last_successful_run": "2026-12-27T16:33:28.352061+05:30"
+  "last_successful_run": "2026-12-28T18:26:45.599511+05:30"
 }

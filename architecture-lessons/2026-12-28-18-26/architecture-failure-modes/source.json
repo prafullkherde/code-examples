@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "architecture-lessons",
+  "topic_id": "architecture/failure-modes",
+  "topic_title": "Failure modes and graceful degradation",
+  "status": "runnable",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:26:45.599511+05:30",
+  "directory": "architecture-lessons/2026-12-28-18-26/architecture-failure-modes",
+  "lesson_title": "Failure modes and graceful degradation",
+  "learning_level": "Architecture-Lessons - conceptual"
+}
