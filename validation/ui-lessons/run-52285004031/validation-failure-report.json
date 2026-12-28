@@ -1,0 +1,14 @@
+{
+  "workflow_run_id": "52285004031",
+  "commit_sha": "657617813175255a271896e76558164bb382f49f",
+  "topic_id": "react/reactivity",
+  "topic_title": "React rendering, hooks, and external stores",
+  "failure_stage": "generation",
+  "first_failure": "RuntimeError: Generated UI lesson failed validation: Generated TypeScript file uses a forbidden API: src/index.ts:34 ('renderComponent')",
+  "retry_result": "attempted-up-to-3",
+  "timestamp": null,
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/52285004031",
+  "outcomes": {
+    "generation": "failure"
+  }
+}
