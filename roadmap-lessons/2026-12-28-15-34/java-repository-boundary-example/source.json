@@ -1,0 +1,16 @@
+{
+  "language": "Java",
+  "lesson_title": "Repository Boundary Example",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T15:34:54.398338+05:30",
+  "collection": "roadmap-lessons",
+  "directory": "roadmap-lessons/2026-12-28-15-34/java-repository-boundary-example",
+  "learning_level": "Roadmap - Java",
+  "topic": {
+    "id": "curated/java/spring-data",
+    "title": "Spring Data repository boundaries",
+    "url": "https://docs.spring.io/spring-data/commons/reference/"
+  },
+  "topic_title": "Spring Data repository boundaries",
+  "project": null
+}
