@@ -1,0 +1,19 @@
+{
+  "workflow_run_id": "52505395921",
+  "commit_sha": "657617813175255a271896e76558164bb382f49f",
+  "topic_id": "react/reactivity",
+  "contract_version": null,
+  "failure_stage": "typecheck",
+  "first_failure": "src/index.ts(82,1): error TS2554: Expected 1 arguments, but got 0.",
+  "retry_result": "not-attempted",
+  "timestamp": "2026-12-29T16:25:27.086440+05:30",
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/52505395921",
+  "outcomes": {
+    "install": "success",
+    "typecheck": "failure",
+    "contract_setup": "success",
+    "contract": "success",
+    "smoke": "failure",
+    "generated_tests": "failure"
+  }
+}
