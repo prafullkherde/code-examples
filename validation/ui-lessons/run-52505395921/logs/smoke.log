@@ -1,0 +1,21 @@
+
+> start
+> tsx src/index.ts
+
+/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/src/index.ts:72
+  const [local, setLocal] = (Counter as any).useState(0);
+                                             ^
+
+TypeError: Counter.useState is not a function or its return value is not iterable
+    at Counter (/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/src/index.ts:72:46)
+    at render (/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/src/index.ts:18:20)
+    at boundRender (/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/src/index.ts:58:37)
+    at render (/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/src/index.ts:82:1)
+    at Object.<anonymous> (/home/runner/work/code-example-repo-tracker-and-impl/code-example-repo-tracker-and-impl/generated-ui-lesson/src/index.ts:84:20)
+    at loadCJSModule (node:internal/modules/esm/translators:195:3)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:235:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v22.24.0
