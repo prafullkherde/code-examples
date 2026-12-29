@@ -100,6 +100,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-26 13:13 — Math Operations in Java (Roadmap - Java)](roadmap-lessons/2026-12-26-13-13/java-math-operations-in-java/README.md)
 - [2026-12-27 12:20 — pyproject.toml Basics (Roadmap - Python)](roadmap-lessons/2026-12-27-12-20/python-pyproject-toml-basics/README.md)
 - [2026-12-28 15:34 — Repository Boundary Example (Roadmap - Java)](roadmap-lessons/2026-12-28-15-34/java-repository-boundary-example/README.md)
+- [2026-12-29 15:19 — Variables and Scopes in Java (Roadmap - Java)](roadmap-lessons/2026-12-29-15-19/java-variables-and-scopes-in-java/README.md)
 ## AI and other examples
 
 - [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)

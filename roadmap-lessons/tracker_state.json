@@ -39,11 +39,12 @@
     "roadmaps/java/content/stream-api@WHxAwfdKHQSOg0TLX05EG.md",
     "roadmaps/java/content/math-operations@ziD_XwzJSFQP_3iLjq9pA.md",
     "roadmaps/python/content/pyprojecttoml@GHKAY9gOykEbxkEeR30wL.md",
-    "curated/java/spring-data"
+    "curated/java/spring-data",
+    "roadmaps/java/content/variables-and-scopes@VBNcAO0STaZJ1iV9A7utv.md"
   ],
   "used_projects": [
     "https://github.com/langchain-ai/rag-from-scratch",
     "https://medium.freecodecamp.org/building-an-image-caption-generator-with-deep-learning-in-tensorflow-a142722e9b1f"
   ],
-  "last_successful_run": "2026-12-28T15:34:54.398338+05:30"
+  "last_successful_run": "2026-12-29T15:19:19.496945+05:30"
 }
