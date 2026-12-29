@@ -57,6 +57,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-27 12:19 — API contracts and compatibility (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-27-12-19/architecture-api-contracts/README.md)
 - [2026-12-27 16:33 — Architecture decision records (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-27-16-33/architecture-adrs/README.md)
 - [2026-12-28 18:26 — Failure modes and graceful degradation (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-28-18-26/architecture-failure-modes/README.md)
+- [2026-12-29 17:46 — Observability and correlation (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-29-17-46/architecture-observability/README.md)
 ## Platform lessons
 
 - [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
