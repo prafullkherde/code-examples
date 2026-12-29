@@ -3,7 +3,8 @@
   "used_topics": [
     "platform/docker-images",
     "platform/docker-compose",
-    "platform/container-security"
+    "platform/container-security",
+    "platform/kubernetes-workloads"
   ],
-  "last_successful_run": "2026-12-28T18:44:52.791167+05:30"
+  "last_successful_run": "2026-12-29T18:09:43.375654+05:30"
 }
