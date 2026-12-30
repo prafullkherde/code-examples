@@ -6,7 +6,8 @@
     "architecture/api-contracts",
     "architecture/adrs",
     "architecture/failure-modes",
-    "architecture/observability"
+    "architecture/observability",
+    "architecture/security-boundaries"
   ],
-  "last_successful_run": "2026-12-29T17:46:32.843626+05:30"
+  "last_successful_run": "2026-12-30T17:13:28.736873+05:30"
 }

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "architecture-lessons",
+  "topic_id": "architecture/security-boundaries",
+  "topic_title": "Security and trust boundaries",
+  "status": "runnable",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T17:13:28.736873+05:30",
+  "directory": "architecture-lessons/2026-12-30-17-13/architecture-security-boundaries",
+  "lesson_title": "Security and trust boundaries",
+  "learning_level": "Architecture-Lessons - conceptual"
+}
