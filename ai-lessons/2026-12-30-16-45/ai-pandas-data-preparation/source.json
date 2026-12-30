@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "ai-lessons",
+  "topic_id": "ai/pandas-data-preparation",
+  "topic_title": "pandas data preparation for AI workflows",
+  "status": "runnable",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T16:45:25.304954+05:30",
+  "directory": "ai-lessons/2026-12-30-16-45/ai-pandas-data-preparation",
+  "lesson_title": "pandas data preparation for AI workflows",
+  "learning_level": "Ai-Lessons - conceptual"
+}
