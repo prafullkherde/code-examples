@@ -4,7 +4,8 @@
     "platform/docker-images",
     "platform/docker-compose",
     "platform/container-security",
-    "platform/kubernetes-workloads"
+    "platform/kubernetes-workloads",
+    "platform/kubernetes-configuration"
   ],
-  "last_successful_run": "2026-12-29T18:09:43.375654+05:30"
+  "last_successful_run": "2026-12-30T17:26:28.004363+05:30"
 }
