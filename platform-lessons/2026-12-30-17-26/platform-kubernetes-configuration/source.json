@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "platform-lessons",
+  "topic_id": "platform/kubernetes-configuration",
+  "topic_title": "Kubernetes configuration, secrets, and health probes",
+  "status": "conceptual",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T17:26:28.004363+05:30",
+  "directory": "platform-lessons/2026-12-30-17-26/platform-kubernetes-configuration",
+  "lesson_title": "Kubernetes configuration, secrets, and health probes",
+  "learning_level": "Platform-Lessons - conceptual"
+}
