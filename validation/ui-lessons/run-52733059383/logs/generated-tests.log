@@ -1,0 +1,29 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+  console.log
+    Count is 0
+
+      at Object.next (src/index.ts:29:13)
+
+  console.log
+    Count is 0
+
+      at Object.next (src/index.ts:29:13)
+
+  console.log
+    Count is 5
+
+      at Object.next (src/index.ts:29:13)
+
+PASS tests/index.test.ts
+  React rendering model without runtime
+    ✓ initial render matches store state (17 ms)
+    ✓ render updates after state change (3 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        1.636 s
+Ran all test suites.
