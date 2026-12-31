@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "platform-lessons",
+  "topic_id": "platform/kubernetes-ingress",
+  "topic_title": "Kubernetes ingress and traffic boundaries",
+  "status": "conceptual",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T17:54:27.072673+05:30",
+  "directory": "platform-lessons/2026-12-31-17-54/platform-kubernetes-ingress",
+  "lesson_title": "Kubernetes ingress and traffic boundaries",
+  "learning_level": "Platform-Lessons - conceptual"
+}

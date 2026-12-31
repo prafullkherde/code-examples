@@ -5,7 +5,8 @@
     "platform/docker-compose",
     "platform/container-security",
     "platform/kubernetes-workloads",
-    "platform/kubernetes-configuration"
+    "platform/kubernetes-configuration",
+    "platform/kubernetes-ingress"
   ],
-  "last_successful_run": "2026-12-30T17:26:28.004363+05:30"
+  "last_successful_run": "2026-12-31T17:54:27.072673+05:30"
 }

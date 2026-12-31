@@ -69,6 +69,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-28 18:44 — Container security, secrets, and least privilege (Platform-Lessons - conceptual)](platform-lessons/2026-12-28-18-44/platform-container-security/README.md)
 - [2026-12-29 18:09 — Kubernetes workloads, deployments, and services (Platform-Lessons - conceptual)](platform-lessons/2026-12-29-18-09/platform-kubernetes-workloads/README.md)
 - [2026-12-30 17:26 — Kubernetes configuration, secrets, and health probes (Platform-Lessons - conceptual)](platform-lessons/2026-12-30-17-26/platform-kubernetes-configuration/README.md)
+- [2026-12-31 17:54 — Kubernetes ingress and traffic boundaries (Platform-Lessons - conceptual)](platform-lessons/2026-12-31-17-54/platform-kubernetes-ingress/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
