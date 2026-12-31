@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "architecture-lessons",
+  "topic_id": "architecture/scalability",
+  "topic_title": "Scalability and capacity assumptions",
+  "status": "runnable",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T17:36:46.568646+05:30",
+  "directory": "architecture-lessons/2026-12-31-17-36/architecture-scalability",
+  "lesson_title": "Scalability and capacity assumptions",
+  "learning_level": "Architecture-Lessons - conceptual"
+}
