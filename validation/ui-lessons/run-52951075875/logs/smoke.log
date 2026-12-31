@@ -1,0 +1,10 @@
+
+> start
+> tsx src/index.ts
+
+[Server] payload: {"message":"Hello, World!","timestamp":1798714238987}
+[Client] hydrated result: {
+  message: 'Hello, World!',
+  clickCount: 0,
+  increment: [Function: increment]
+}

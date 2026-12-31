@@ -1,0 +1,19 @@
+{
+  "workflow_run_id": "52951075875",
+  "commit_sha": "657617813175255a271896e76558164bb382f49f",
+  "topic_id": "react/server-components",
+  "contract_version": null,
+  "failure_stage": "generated_tests",
+  "first_failure": "expect(received).toBe(expected) // Object.is equality",
+  "retry_result": "not-attempted",
+  "timestamp": "2026-12-31T16:20:05.545198+05:30",
+  "artifact_url": "https://github.com/prafullkherde/code-example-repo-tracker-and-impl/actions/runs/52951075875",
+  "outcomes": {
+    "install": "success",
+    "typecheck": "success",
+    "contract_setup": "success",
+    "contract": "success",
+    "smoke": "success",
+    "generated_tests": "failure"
+  }
+}
