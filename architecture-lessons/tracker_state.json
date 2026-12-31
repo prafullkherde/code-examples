@@ -7,7 +7,8 @@
     "architecture/adrs",
     "architecture/failure-modes",
     "architecture/observability",
-    "architecture/security-boundaries"
+    "architecture/security-boundaries",
+    "architecture/scalability"
   ],
-  "last_successful_run": "2026-12-30T17:13:28.736873+05:30"
+  "last_successful_run": "2026-12-31T17:36:46.568646+05:30"
 }
