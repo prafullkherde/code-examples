@@ -22,7 +22,8 @@
     "angular/rxjs-state",
     "angular/ngrx-component-store",
     "angular/ngxs",
-    "react/reactivity"
+    "react/reactivity",
+    "react/server-components"
   ],
-  "last_successful_run": "2026-12-30T16:11:54.633369+05:30"
+  "last_successful_run": "2027-01-01T12:19:40.755305+05:30"
 }

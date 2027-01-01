@@ -1,0 +1,5 @@
+
+> start
+> tsx src/index.ts
+
+<div><h1>Welcome</h1><p>Count: 42 (client)</p></div>
