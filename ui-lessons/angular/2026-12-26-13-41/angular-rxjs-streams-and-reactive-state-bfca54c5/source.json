@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "language": "TypeScript",
+  "framework": "Angular",
+  "lesson_title": "RxJS Streams and Reactive State",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T13:41:49.472201+05:30",
+  "topic": {
+    "id": "angular/rxjs-state",
+    "framework": "Angular",
+    "area": "State management",
+    "title": "RxJS streams and reactive state",
+    "sources": [
+      "https://rxjs.dev/guide/overview"
+    ],
+    "outcome": "Compose observable state with cancellation, derived streams, and explicit subscription lifetimes."
+  },
+  "topic_title": "RxJS streams and reactive state",
+  "collection": "ui-lessons",
+  "directory": "ui-lessons/angular/2026-12-26-13-41/angular-rxjs-streams-and-reactive-state",
+  "track": "angular",
+  "status": "conceptual",
+  "case_study": "case-study.md"
+}
