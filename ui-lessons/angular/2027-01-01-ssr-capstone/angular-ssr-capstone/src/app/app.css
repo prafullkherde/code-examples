@@ -1,0 +1,10 @@
+:host {
+  display: block;
+  max-width: 42rem;
+  margin: 4rem auto;
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  color: #b52e31;
+}
