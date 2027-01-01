@@ -24,7 +24,8 @@
     "angular/ngxs",
     "react/reactivity",
     "react/server-components",
-    "react/state-management"
+    "react/state-management",
+    "shared/testing"
   ],
-  "last_successful_run": "2027-01-01T16:30:04.384263+05:30"
+  "last_successful_run": "2027-01-01T20:55:14.864312+05:30"
 }
