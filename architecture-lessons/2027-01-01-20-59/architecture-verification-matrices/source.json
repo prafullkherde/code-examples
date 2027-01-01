@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "architecture-lessons",
+  "topic_id": "architecture/verification-matrices",
+  "topic_title": "Verification matrices and acceptance evidence",
+  "status": "runnable",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:59:05.872919+05:30",
+  "directory": "architecture-lessons/2027-01-01-20-59/architecture-verification-matrices",
+  "lesson_title": "Verification matrices and acceptance evidence",
+  "learning_level": "Architecture-Lessons - conceptual"
+}

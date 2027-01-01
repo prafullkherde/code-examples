@@ -68,6 +68,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-30 17:13 — Security and trust boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-30-17-13/architecture-security-boundaries/README.md)
 - [2026-12-31 17:36 — Scalability and capacity assumptions (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-31-17-36/architecture-scalability/README.md)
 - [2027-01-01 18:00 — Migration and strangler strategies (Architecture-Lessons - conceptual)](architecture-lessons/2027-01-01-18-00/architecture-migration/README.md)
+- [2027-01-01 20:59 — Verification matrices and acceptance evidence (Architecture-Lessons - conceptual)](architecture-lessons/2027-01-01-20-59/architecture-verification-matrices/README.md)
 ## Platform lessons
 
 - [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
