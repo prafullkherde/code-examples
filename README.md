@@ -55,6 +55,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-29 17:09 — NumPy arrays for AI data and numerical reasoning (Ai-Lessons - conceptual)](ai-lessons/2026-12-29-17-09/ai-numpy-foundations/README.md)
 - [2026-12-30 16:45 — pandas data preparation for AI workflows (Ai-Lessons - conceptual)](ai-lessons/2026-12-30-16-45/ai-pandas-data-preparation/README.md)
 - [2027-01-01 12:18 — scikit-learn estimators, pipelines, and evaluation (Ai-Lessons - conceptual)](ai-lessons/2027-01-01-12-18/ai-scikit-learn-basics/README.md)
+- [2027-01-01 20:58 — PyTorch tensors, modules, and training boundaries (Ai-Lessons - conceptual)](ai-lessons/2027-01-01-20-58/ai-pytorch-tensors/README.md)
 ## Architecture lessons
 
 - [2026-12-26 13:45 — System context and C4 boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-26-13-45/architecture-system-context/README.md)
@@ -67,6 +68,15 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-30 17:13 — Security and trust boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-30-17-13/architecture-security-boundaries/README.md)
 - [2026-12-31 17:36 — Scalability and capacity assumptions (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-31-17-36/architecture-scalability/README.md)
 - [2027-01-01 18:00 — Migration and strangler strategies (Architecture-Lessons - conceptual)](architecture-lessons/2027-01-01-18-00/architecture-migration/README.md)
+## Platform lessons
+
+- [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
+- [2026-12-27 16:42 — Docker Compose service and network boundaries (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-16-42/platform-docker-compose/README.md)
+- [2026-12-28 18:44 — Container security, secrets, and least privilege (Platform-Lessons - conceptual)](platform-lessons/2026-12-28-18-44/platform-container-security/README.md)
+- [2026-12-29 18:09 — Kubernetes workloads, deployments, and services (Platform-Lessons - conceptual)](platform-lessons/2026-12-29-18-09/platform-kubernetes-workloads/README.md)
+- [2026-12-30 17:26 — Kubernetes configuration, secrets, and health probes (Platform-Lessons - conceptual)](platform-lessons/2026-12-30-17-26/platform-kubernetes-configuration/README.md)
+- [2026-12-31 17:54 — Kubernetes ingress and traffic boundaries (Platform-Lessons - conceptual)](platform-lessons/2026-12-31-17-54/platform-kubernetes-ingress/README.md)
+- [2027-01-01 18:23 — Kubernetes rollout, failure, and observability evidence (Platform-Lessons - conceptual)](platform-lessons/2027-01-01-18-23/platform-kubernetes-observability/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
@@ -123,15 +133,6 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-12 22:49 — MCP Tool Catalog Validation (L4 - Retrieval and agent patterns)](examples/2026-12-12-22-49/mcp-tool-catalog-validation/README.md)
 - [2026-12-13 22:05 — Multi‑Source MCP Client Demo (L4 - Retrieval and agent patterns)](examples/2026-12-13-22-05/multi-source-mcp-client-demo/README.md)
 - [2026-12-17 14:20 — Function Dispatch Example (L1 - Foundational programming concepts)](examples/2026-12-17-14-20/function-dispatch-example/README.md)
-## Platform lessons
-
-- [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
-- [2026-12-27 16:42 — Docker Compose service and network boundaries (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-16-42/platform-docker-compose/README.md)
-- [2026-12-28 18:44 — Container security, secrets, and least privilege (Platform-Lessons - conceptual)](platform-lessons/2026-12-28-18-44/platform-container-security/README.md)
-- [2026-12-29 18:09 — Kubernetes workloads, deployments, and services (Platform-Lessons - conceptual)](platform-lessons/2026-12-29-18-09/platform-kubernetes-workloads/README.md)
-- [2026-12-30 17:26 — Kubernetes configuration, secrets, and health probes (Platform-Lessons - conceptual)](platform-lessons/2026-12-30-17-26/platform-kubernetes-configuration/README.md)
-- [2026-12-31 17:54 — Kubernetes ingress and traffic boundaries (Platform-Lessons - conceptual)](platform-lessons/2026-12-31-17-54/platform-kubernetes-ingress/README.md)
-- [2027-01-01 18:23 — Kubernetes rollout, failure, and observability evidence (Platform-Lessons - conceptual)](platform-lessons/2027-01-01-18-23/platform-kubernetes-observability/README.md)
 ## Folder structure
 
 ```text

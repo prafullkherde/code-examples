@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "ai-lessons",
+  "topic_id": "ai/pytorch-tensors",
+  "topic_title": "PyTorch tensors, modules, and training boundaries",
+  "status": "runnable",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:58:03.490112+05:30",
+  "directory": "ai-lessons/2027-01-01-20-58/ai-pytorch-tensors",
+  "lesson_title": "PyTorch tensors, modules, and training boundaries",
+  "learning_level": "Ai-Lessons - conceptual"
+}

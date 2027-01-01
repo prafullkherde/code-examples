@@ -6,7 +6,8 @@
     "ai/llm-fundamentals",
     "ai/numpy-foundations",
     "ai/pandas-data-preparation",
-    "ai/scikit-learn-basics"
+    "ai/scikit-learn-basics",
+    "ai/pytorch-tensors"
   ],
-  "last_successful_run": "2027-01-01T12:18:34.018104+05:30"
+  "last_successful_run": "2027-01-01T20:58:03.490112+05:30"
 }
