@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "collection": "ui-lessons",
+  "directory": "ui-lessons/angular/2027-01-01-ssr-capstone/angular-ssr-capstone",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:00:00+00:00",
+  "lesson_title": "Angular SSR capstone: server rendering and browser boundaries",
+  "learning_level": "Framework capstone",
+  "language": "TypeScript",
+  "framework": "Angular",
+  "kind": "capstone",
+  "repository": {
+    "full_name": "prafullkherde/code-examples"
+  },
+  "example": {
+    "title": "Angular SSR capstone",
+    "path": "ui-lessons/angular/2027-01-01-ssr-capstone/angular-ssr-capstone"
+  },
+  "sources": [
+    "https://angular.dev/guide/ssr",
+    "https://angular.dev/guide/hydration"
+  ]
+}

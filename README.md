@@ -17,10 +17,28 @@ New lessons use explicit tracks:
 Legacy dated lessons remain in their original locations during the migration
 phase. New publishing must use the canonical track directories.
 
+Lesson labels distinguish the learning level:
+
+- **Conceptual** lessons model an idea with small, framework-free code.
+- **Framework-specific** lessons use a framework package or runtime.
+- **Capstones** run a real application or deployment-oriented workflow.
+
+The first runnable framework capstone is
+[Angular SSR: server rendering and browser boundaries](ui-lessons/angular/2027-01-01-ssr-capstone/angular-ssr-capstone/README.md).
+Conceptual lessons remain useful, but they should not be read as substitutes
+for a real framework application.
+
+See [MIGRATION.md](MIGRATION.md) for the legacy-to-canonical path mapping.
+
+This repository is licensed under the [MIT License](LICENSE). Discovered
+upstream repositories and their source files may have separate licenses;
+verify provenance and licensing before reuse.
+
 
 
 ## UI lessons
 
+- [2027-01-01 — Angular SSR capstone: server rendering and browser boundaries (Angular: framework capstone)](ui-lessons/angular/2027-01-01-ssr-capstone/angular-ssr-capstone/README.md)
 - [2026-12-16 — Ivy‑style Rendering Demo (Angular: Ivy rendering and incremental DOM)](examples/2026-12-16-21-00-angular-ivy-rendering-and-incremental-dom-66937592/README.md)
 
 - [2026-12-17 — Default vs OnPush Change Detection Demo (Angular: Default and OnPush change detection)](examples/2026-12-17-06-02-angular-default-and-onpush-change-detection-34b1b585/README.md)
