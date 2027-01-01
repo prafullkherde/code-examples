@@ -1,0 +1,10 @@
+
+> start
+> tsx src/index.ts
+
+{
+  "local": 42,
+  "context": 42,
+  "reducer": 42,
+  "external": 42
+}

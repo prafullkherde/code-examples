@@ -1,0 +1,14 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+PASS tests/index.test.ts
+  ComponentState ownership demo
+    ✓ readAll returns consistent values from all sources (2 ms)
+    ✓ external store updates are reflected when readAll is called again (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        1.784 s
+Ran all test suites.
