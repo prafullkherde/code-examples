@@ -9,7 +9,8 @@
     "architecture/observability",
     "architecture/security-boundaries",
     "architecture/scalability",
-    "architecture/migration"
+    "architecture/migration",
+    "architecture/verification-matrices"
   ],
-  "last_successful_run": "2027-01-01T18:00:44.104392+05:30"
+  "last_successful_run": "2027-01-01T20:59:05.872919+05:30"
 }
