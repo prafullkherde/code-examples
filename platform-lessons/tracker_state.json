@@ -6,7 +6,8 @@
     "platform/container-security",
     "platform/kubernetes-workloads",
     "platform/kubernetes-configuration",
-    "platform/kubernetes-ingress"
+    "platform/kubernetes-ingress",
+    "platform/kubernetes-observability"
   ],
-  "last_successful_run": "2026-12-31T17:54:27.072673+05:30"
+  "last_successful_run": "2027-01-01T18:23:06.328850+05:30"
 }

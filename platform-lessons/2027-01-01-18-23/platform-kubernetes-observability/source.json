@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "platform-lessons",
+  "topic_id": "platform/kubernetes-observability",
+  "topic_title": "Kubernetes rollout, failure, and observability evidence",
+  "status": "conceptual",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T18:23:06.328850+05:30",
+  "directory": "platform-lessons/2027-01-01-18-23/platform-kubernetes-observability",
+  "lesson_title": "Kubernetes rollout, failure, and observability evidence",
+  "learning_level": "Platform-Lessons - conceptual"
+}
