@@ -1,0 +1,15 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+PASS tests/index.test.ts
+  ✓ ServerComponent returns correct payload (3 ms)
+  ✓ serialize produces JSON string (1 ms)
+  ✓ ClientComponent hydrates payload correctly
+  ✓ renderPage composes full flow (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       4 passed, 4 total
+Snapshots:   0 total
+Time:        2.087 s
+Ran all test suites.
