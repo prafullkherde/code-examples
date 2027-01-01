@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "architecture-lessons",
+  "topic_id": "architecture/migration",
+  "topic_title": "Migration and strangler strategies",
+  "status": "runnable",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T18:00:44.104392+05:30",
+  "directory": "architecture-lessons/2027-01-01-18-00/architecture-migration",
+  "lesson_title": "Migration and strangler strategies",
+  "learning_level": "Architecture-Lessons - conceptual"
+}
