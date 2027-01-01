@@ -51,6 +51,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-28 17:56 — LLM fundamentals (Ai-Lessons - conceptual)](ai-lessons/2026-12-28-17-56/ai-llm-fundamentals/README.md)
 - [2026-12-29 17:09 — NumPy arrays for AI data and numerical reasoning (Ai-Lessons - conceptual)](ai-lessons/2026-12-29-17-09/ai-numpy-foundations/README.md)
 - [2026-12-30 16:45 — pandas data preparation for AI workflows (Ai-Lessons - conceptual)](ai-lessons/2026-12-30-16-45/ai-pandas-data-preparation/README.md)
+- [2027-01-01 12:18 — scikit-learn estimators, pipelines, and evaluation (Ai-Lessons - conceptual)](ai-lessons/2027-01-01-12-18/ai-scikit-learn-basics/README.md)
 ## Architecture lessons
 
 - [2026-12-26 13:45 — System context and C4 boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-26-13-45/architecture-system-context/README.md)

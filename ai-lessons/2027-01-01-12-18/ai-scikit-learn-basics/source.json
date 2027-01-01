@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "ai-lessons",
+  "topic_id": "ai/scikit-learn-basics",
+  "topic_title": "scikit-learn estimators, pipelines, and evaluation",
+  "status": "runnable",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T12:18:34.018104+05:30",
+  "directory": "ai-lessons/2027-01-01-12-18/ai-scikit-learn-basics",
+  "lesson_title": "scikit-learn estimators, pipelines, and evaluation",
+  "learning_level": "Ai-Lessons - conceptual"
+}
