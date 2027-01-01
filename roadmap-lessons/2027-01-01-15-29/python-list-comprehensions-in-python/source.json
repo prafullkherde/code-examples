@@ -1,0 +1,21 @@
+{
+  "language": "Python",
+  "lesson_title": "List Comprehensions in Python",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:29:08.283173+05:30",
+  "collection": "roadmap-lessons",
+  "directory": "roadmap-lessons/2027-01-01-15-29/python-list-comprehensions-in-python",
+  "learning_level": "Roadmap - Python",
+  "topic": {
+    "id": "roadmaps/python/content/list-comprehensions@4gtmtYWYRWqwLdZRL0XMg.md",
+    "title": "List Comprehensions",
+    "url": "https://raw.githubusercontent.com/nilbuild/developer-roadmap/master/roadmaps/python/content/list-comprehensions@4gtmtYWYRWqwLdZRL0XMg.md"
+  },
+  "topic_title": "List Comprehensions",
+  "project": {
+    "language": "Python",
+    "title": "Build a Todo List with Flask and RethinkDB",
+    "url": "https://realpython.com/blog/python/rethink-flask-a-simple-todo-list-powered-by-flask-and-rethinkdb/",
+    "catalog": "project-based-learning"
+  }
+}

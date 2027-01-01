@@ -40,11 +40,13 @@
     "roadmaps/java/content/math-operations@ziD_XwzJSFQP_3iLjq9pA.md",
     "roadmaps/python/content/pyprojecttoml@GHKAY9gOykEbxkEeR30wL.md",
     "curated/java/spring-data",
-    "roadmaps/java/content/variables-and-scopes@VBNcAO0STaZJ1iV9A7utv.md"
+    "roadmaps/java/content/variables-and-scopes@VBNcAO0STaZJ1iV9A7utv.md",
+    "roadmaps/python/content/list-comprehensions@4gtmtYWYRWqwLdZRL0XMg.md"
   ],
   "used_projects": [
     "https://github.com/langchain-ai/rag-from-scratch",
-    "https://medium.freecodecamp.org/building-an-image-caption-generator-with-deep-learning-in-tensorflow-a142722e9b1f"
+    "https://medium.freecodecamp.org/building-an-image-caption-generator-with-deep-learning-in-tensorflow-a142722e9b1f",
+    "https://realpython.com/blog/python/rethink-flask-a-simple-todo-list-powered-by-flask-and-rethinkdb/"
   ],
-  "last_successful_run": "2026-12-29T15:19:19.496945+05:30"
+  "last_successful_run": "2027-01-01T15:29:08.283173+05:30"
 }

@@ -64,6 +64,14 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-29 17:46 — Observability and correlation (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-29-17-46/architecture-observability/README.md)
 - [2026-12-30 17:13 — Security and trust boundaries (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-30-17-13/architecture-security-boundaries/README.md)
 - [2026-12-31 17:36 — Scalability and capacity assumptions (Architecture-Lessons - conceptual)](architecture-lessons/2026-12-31-17-36/architecture-scalability/README.md)
+## Platform lessons
+
+- [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
+- [2026-12-27 16:42 — Docker Compose service and network boundaries (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-16-42/platform-docker-compose/README.md)
+- [2026-12-28 18:44 — Container security, secrets, and least privilege (Platform-Lessons - conceptual)](platform-lessons/2026-12-28-18-44/platform-container-security/README.md)
+- [2026-12-29 18:09 — Kubernetes workloads, deployments, and services (Platform-Lessons - conceptual)](platform-lessons/2026-12-29-18-09/platform-kubernetes-workloads/README.md)
+- [2026-12-30 17:26 — Kubernetes configuration, secrets, and health probes (Platform-Lessons - conceptual)](platform-lessons/2026-12-30-17-26/platform-kubernetes-configuration/README.md)
+- [2026-12-31 17:54 — Kubernetes ingress and traffic boundaries (Platform-Lessons - conceptual)](platform-lessons/2026-12-31-17-54/platform-kubernetes-ingress/README.md)
 ## Roadmap lessons
 
 - [2026-12-05 15:48 — Threads in Java (Roadmap - Java)](roadmap-lessons/2026-12-05-15-48/java-threads-in-java/README.md)
@@ -104,6 +112,7 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-27 12:20 — pyproject.toml Basics (Roadmap - Python)](roadmap-lessons/2026-12-27-12-20/python-pyproject-toml-basics/README.md)
 - [2026-12-28 15:34 — Repository Boundary Example (Roadmap - Java)](roadmap-lessons/2026-12-28-15-34/java-repository-boundary-example/README.md)
 - [2026-12-29 15:19 — Variables and Scopes in Java (Roadmap - Java)](roadmap-lessons/2026-12-29-15-19/java-variables-and-scopes-in-java/README.md)
+- [2027-01-01 15:29 — List Comprehensions in Python (Roadmap - Python)](roadmap-lessons/2027-01-01-15-29/python-list-comprehensions-in-python/README.md)
 ## AI and other examples
 
 - [2026-12-03 — Tool calling: connect a model response to a safe local function (L3 - LLM application basics)](examples/2026-12-03/openai-cookbook-model-selection-guide/README.md)
@@ -119,14 +128,6 @@ phase. New publishing must use the canonical track directories.
 - [2026-12-12 22:49 — MCP Tool Catalog Validation (L4 - Retrieval and agent patterns)](examples/2026-12-12-22-49/mcp-tool-catalog-validation/README.md)
 - [2026-12-13 22:05 — Multi‑Source MCP Client Demo (L4 - Retrieval and agent patterns)](examples/2026-12-13-22-05/multi-source-mcp-client-demo/README.md)
 - [2026-12-17 14:20 — Function Dispatch Example (L1 - Foundational programming concepts)](examples/2026-12-17-14-20/function-dispatch-example/README.md)
-## Platform lessons
-
-- [2026-12-27 12:10 — Docker images, layers, and reproducible builds (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-12-10/platform-docker-images/README.md)
-- [2026-12-27 16:42 — Docker Compose service and network boundaries (Platform-Lessons - conceptual)](platform-lessons/2026-12-27-16-42/platform-docker-compose/README.md)
-- [2026-12-28 18:44 — Container security, secrets, and least privilege (Platform-Lessons - conceptual)](platform-lessons/2026-12-28-18-44/platform-container-security/README.md)
-- [2026-12-29 18:09 — Kubernetes workloads, deployments, and services (Platform-Lessons - conceptual)](platform-lessons/2026-12-29-18-09/platform-kubernetes-workloads/README.md)
-- [2026-12-30 17:26 — Kubernetes configuration, secrets, and health probes (Platform-Lessons - conceptual)](platform-lessons/2026-12-30-17-26/platform-kubernetes-configuration/README.md)
-- [2026-12-31 17:54 — Kubernetes ingress and traffic boundaries (Platform-Lessons - conceptual)](platform-lessons/2026-12-31-17-54/platform-kubernetes-ingress/README.md)
 ## Folder structure
 
 ```text
