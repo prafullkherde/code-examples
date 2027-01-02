@@ -1,0 +1,16 @@
+
+> test
+> jest --runInBand --testPathIgnorePatterns=contract.test.ts
+
+PASS tests/index.test.ts
+  estimateBuildTime
+    ✓ calculates correct time for each size (2 ms)
+  chooseFastest
+    ✓ selects Vite for large projects (1 ms)
+    ✓ selects Vite for small projects as well
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        1.737 s
+Ran all test suites.
