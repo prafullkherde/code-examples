@@ -42,12 +42,13 @@
     "curated/java/spring-data",
     "roadmaps/java/content/variables-and-scopes@VBNcAO0STaZJ1iV9A7utv.md",
     "roadmaps/python/content/list-comprehensions@4gtmtYWYRWqwLdZRL0XMg.md",
-    "roadmaps/python/content/black@DS6nuAUhUYcqiJDmQisKM.md"
+    "roadmaps/python/content/black@DS6nuAUhUYcqiJDmQisKM.md",
+    "curated/python/pytest"
   ],
   "used_projects": [
     "https://github.com/langchain-ai/rag-from-scratch",
     "https://medium.freecodecamp.org/building-an-image-caption-generator-with-deep-learning-in-tensorflow-a142722e9b1f",
     "https://realpython.com/blog/python/rethink-flask-a-simple-todo-list-powered-by-flask-and-rethinkdb/"
   ],
-  "last_successful_run": "2027-01-01T21:08:51.880966+05:30"
+  "last_successful_run": "2027-01-02T14:57:28.662172+05:30"
 }
