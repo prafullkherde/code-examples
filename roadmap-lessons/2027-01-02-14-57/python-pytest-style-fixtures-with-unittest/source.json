@@ -1,0 +1,16 @@
+{
+  "language": "Python",
+  "lesson_title": "Pytest\u2011style Fixtures with unittest",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:57:28.662172+05:30",
+  "collection": "roadmap-lessons",
+  "directory": "roadmap-lessons/2027-01-02-14-57/python-pytest-style-fixtures-with-unittest",
+  "learning_level": "Roadmap - Python",
+  "topic": {
+    "id": "curated/python/pytest",
+    "title": "pytest fixtures and test isolation",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html"
+  },
+  "topic_title": "pytest fixtures and test isolation",
+  "project": null
+}
