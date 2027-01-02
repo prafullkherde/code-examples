@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "collection": "ai-lessons",
+  "topic_id": "ai/transformers-inference",
+  "topic_title": "Transformer inference and model-tokenizer boundaries",
+  "status": "runnable",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T16:19:10.729908+05:30",
+  "directory": "ai-lessons/2027-01-02-16-19/ai-transformers-inference",
+  "lesson_title": "Transformer inference and model-tokenizer boundaries",
+  "learning_level": "Ai-Lessons - conceptual"
+}
