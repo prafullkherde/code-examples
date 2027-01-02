@@ -1,0 +1,7 @@
+
+> start
+> tsx src/index.ts
+
+Small project -> Vite
+Medium project -> Vite
+Large project -> Vite
